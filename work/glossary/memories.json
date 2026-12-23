@@ -1,0 +1,79 @@
+{
+  "note": "Side characters and references in the three childhood memory scenes. Aliases and unconfirmed fields stay null. English renderings are local editorial choices.",
+  "people": [
+    {
+      "jp": "シオネ",
+      "en": "Shione",
+      "full": "Shione Arada",
+      "alias": null,
+      "gender": "female",
+      "role": "Representative of humanity in the oni's memory",
+      "voice": "Kind to the oni at times and frightening at others.",
+      "sources": [
+        "https://www.alfasystem.net/novel/etc/return/16-1.htm",
+        "https://nazomoe.pun.jp/mw/index.php?title=先代のシオネ・アラダ",
+        "10933 voice 119"
+      ]
+    },
+    {
+      "jp": "新井木勇美",
+      "en": "Yumi Araigi",
+      "alias": null,
+      "gender": "female",
+      "role": "Mechanic, childhood acquaintance of Atsushi",
+      "voice": "Energetic and fond of gossip.",
+      "sources": [
+        "https://w.atwiki.jp/sakaki-gunparade/pages/31.html",
+        "https://www.ne.jp/asahi/home/textnerd/gpm/words/g-mode.html",
+        "10933 voice 122"
+      ]
+    },
+    {
+      "jp": "石塚加奈子",
+      "en": "Kanako Ishizuka",
+      "gender": "female",
+      "alias": null,
+      "role": "Hiroshi's younger sister",
+      "voice": null,
+      "sources": [
+        "https://w.atwiki.jp/sakaki-gunparade/pages/27.html",
+        "10933 and 10935 voice 312"
+      ]
+    },
+    {
+      "jp": "グレートワイズマン",
+      "en": "Great Wise Man",
+      "gender": null,
+      "alias": null,
+      "role": "Guide in Junichi's account of migration from Mars",
+      "voice": null,
+      "sources": [
+        "https://w.atwiki.jp/kenran/pages/206.html",
+        "10933 voice 302"
+      ]
+    },
+    {
+      "jp": "黒にして兄弟",
+      "en": "Brothers in Black",
+      "gender": "male",
+      "alias": "Eija brothers",
+      "role": "Pair entrusted with Kenji's care",
+      "voice": null,
+      "sources": [
+        "https://nazomoe.pun.jp/mw/index.php?title=エイジャ兄弟",
+        "10937 voice 201"
+      ]
+    }
+  ],
+  "terms": {
+    "火星": "Mars",
+    "鬼": "oni",
+    "精霊": "spirit",
+    "絢爛舞踏": "Kenran Butoh",
+    "思い出の品": "memento"
+  },
+  "sources": [
+    "https://w.atwiki.jp/sakaki-gunparade/pages/18.html",
+    "SCPS-15108, 10933 to 10939"
+  ]
+}

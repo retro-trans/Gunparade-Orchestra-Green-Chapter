@@ -1,0 +1,969 @@
+{
+  "sources": {
+    "disc": "SCPS-15108 / GPOFILES / 12275 TITLEMESS.AQA and 10288 SC1_1KA_TXT.BIN",
+    "roster": "https://w.atwiki.jp/sakaki-gunparade/pages/27.html",
+    "bandai": "https://www.b-ch.com/titles/438/",
+    "march": "https://www.b-ch.com/titles/325/",
+    "zengyo": "https://nazomoe.pun.jp/mw/index.php?title=善行忠孝",
+    "ranks": "https://w.atwiki.jp/sakaki-gunparade/pages/76.html",
+    "game": "https://www.alfasystem.net/game/gpo/gpog/wall.html"
+  },
+  "note": "Use given name first. Sources are cross-references by roster, not confirmation of every field. Null means unverified. In-game profiles take priority for voice. Companion and transfer details require further checking.",
+  "characters": [
+    {
+      "id": 0,
+      "jp": "石田咲良",
+      "en": "Sara Ishida",
+      "gender": "female",
+      "alias": null,
+      "role": "company commander",
+      "voice": "A child prodigy, she adores her own talent. Vanity aside, she's a fine leader, now on trial as company commander.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 1,
+      "jp": "横山亜美",
+      "en": "Ami Yokoyama",
+      "gender": "female",
+      "alias": null,
+      "role": "vanguard leader",
+      "voice": "'I'll send you flying!' cries this trusty but old-fashioned trailblazer. She knows love inside out, unless it's aimed at her.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 2,
+      "jp": "小島航",
+      "en": "Ko Kojima",
+      "gender": "male",
+      "alias": null,
+      "role": "pilot",
+      "voice": "Raised by an eccentric older brother. Unapproachable and fiercely righteous.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 3,
+      "jp": "村田彩華",
+      "en": "Saika Murata",
+      "gender": "female",
+      "alias": null,
+      "role": "senior squad member",
+      "voice": "Once gifted, now ordinary. The unit's eldest looks after everyone despite her troubles.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 4,
+      "jp": "竹内優斗",
+      "en": "Yuto Takeuchi",
+      "gender": "male",
+      "alias": null,
+      "role": "pilot",
+      "voice": "Known for being kind and easy to fool. An exceptionally skilled pilot.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 5,
+      "jp": "谷口竜馬",
+      "en": "Ryoma Taniguchi",
+      "gender": "male",
+      "alias": null,
+      "role": "judoka",
+      "voice": "A stickler for the rules. Powerfully built and no slouch at judo.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 6,
+      "jp": "鈴木真央",
+      "en": "Maho Suzuki",
+      "gender": "female",
+      "alias": null,
+      "role": "student",
+      "voice": "There's an odd air about this girl. Much about her is a mystery.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 7,
+      "jp": "佐藤尚也",
+      "en": "Naoya Sato",
+      "gender": "male",
+      "alias": null,
+      "role": "Maho's protector",
+      "voice": "He vowed to endure hardship for Maho Suzuki and was denied an ordinary life.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 8,
+      "jp": "渡部愛梨沙",
+      "en": "Arisa Watanabe",
+      "gender": "female",
+      "alias": null,
+      "role": "pilot",
+      "voice": "A girl with a crush on Naoya Sato. People think she's rough, perhaps because she's practiced judo since childhood.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 9,
+      "jp": "野口直也",
+      "en": "Michiya Noguchi",
+      "gender": "male",
+      "alias": null,
+      "role": "maintenance lead",
+      "voice": "An unremarkable sort, with a tendency to tell lies.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 10,
+      "jp": "山口葉月",
+      "en": "Hazuki Yamaguchi",
+      "gender": "female",
+      "alias": null,
+      "role": "student",
+      "voice": "Very good at looking after others. A fast talker with a short memory.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 11,
+      "jp": "岩崎仲俊",
+      "en": "Nakatoshi Iwasaki",
+      "gender": "male",
+      "alias": null,
+      "role": "writer",
+      "voice": "A born freeloader. A gifted writer who turns out one elegant piece after another.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 12,
+      "jp": "工藤百華",
+      "en": "Momoka Kudo",
+      "gender": "female",
+      "alias": null,
+      "role": "student",
+      "voice": "A beauty many men admire. There's a strange mystery about her.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 13,
+      "jp": "菅原乃恵留",
+      "en": "Noel Sugawara",
+      "gender": "female",
+      "alias": null,
+      "role": "student",
+      "voice": "Brilliant in both studies and sports. She suffers from anemia.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 14,
+      "jp": "吉田遥",
+      "en": "Haruka Yoshida",
+      "gender": "female",
+      "alias": null,
+      "role": "gamer",
+      "voice": "A gamer afraid of the opposite sex. Has remarkably keen instincts.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 15,
+      "jp": "上田虎雄",
+      "en": "Torao Ueda",
+      "gender": "male",
+      "alias": null,
+      "role": "pilot",
+      "voice": "Timid and hates conflict. Often talks to himself as if someone were answering.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 16,
+      "jp": "小島空",
+      "en": "Sora Kojima",
+      "gender": "male",
+      "alias": null,
+      "role": "Ko's older brother",
+      "voice": null,
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 17,
+      "jp": "ペンギン",
+      "en": "Penguin",
+      "gender": null,
+      "alias": "Hard-Boiled Penguin",
+      "role": "penguin",
+      "voice": "Hard-boiled",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 18,
+      "jp": "瀬戸口隆之",
+      "en": "Takayuki Setoguchi",
+      "gender": "male",
+      "alias": null,
+      "role": "hero from Kyushu",
+      "voice": "Transferred from the Kyushu front. Can someone so flippant really be a hero?",
+      "sources": [
+        "disc",
+        "march"
+      ]
+    },
+    {
+      "id": 19,
+      "jp": "壬生屋未央",
+      "en": "Mio Mibuya",
+      "gender": "female",
+      "alias": null,
+      "role": "martial artist",
+      "voice": "Transferred from the Kyushu front. A martial arts expert and a bit of a purist.",
+      "sources": [
+        "disc",
+        "march"
+      ]
+    },
+    {
+      "id": 20,
+      "jp": "東原希望",
+      "en": "Nonomi Higashihara",
+      "gender": "female",
+      "alias": null,
+      "role": "attunement specialist",
+      "voice": "Transferred from the Kyushu front. Small and frail, but gifted at attunement.",
+      "sources": [
+        "disc",
+        "march"
+      ]
+    },
+    {
+      "id": 21,
+      "jp": "青の厚志",
+      "en": "Atsushi the Blue",
+      "gender": "male",
+      "alias": null,
+      "role": "hero of Kyushu",
+      "voice": "Transferred from the Kyushu front. Played a key role in the victory there.",
+      "sources": [
+        "disc",
+        "march"
+      ]
+    },
+    {
+      "id": 22,
+      "jp": "源健司",
+      "en": "Kenji Gen",
+      "gender": "male",
+      "alias": null,
+      "role": "mountain cavalry",
+      "voice": "The biggest delinquent of his day. Tough, pure of heart and loyal to a fault. A man's man. Wanna fight? Bring it on!",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 23,
+      "jp": "金城美姫",
+      "en": "Miki Kinjo",
+      "gender": "female",
+      "alias": "Kinjo",
+      "role": "mountain cavalry",
+      "voice": "She idolizes her grandfather, a brave soldier. Her stunning legs and sultry kicks knock out foes and suitors alike.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 24,
+      "jp": "竜造寺紫苑",
+      "en": "Shion Ryuzoji",
+      "gender": "male",
+      "alias": null,
+      "role": "mountain cavalry",
+      "voice": "A politician's son and heir. A kind boy whose keen sense of fairness makes him uneasy about his special treatment.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 25,
+      "jp": "スキピオ",
+      "en": "Scipio",
+      "gender": null,
+      "alias": "Scipio Numa Bufricola",
+      "role": "animal companion",
+      "voice": null,
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 26,
+      "jp": "柱空歌",
+      "en": "Kuka Hashira",
+      "gender": "female",
+      "alias": null,
+      "role": "soldier",
+      "voice": "A sheltered young lady. She tries hard to be a soldier, but knows so little of the world that people take her for a ditz.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 27,
+      "jp": "深澤正俊",
+      "en": "Masatoshi Fukazawa",
+      "gender": "male",
+      "alias": null,
+      "role": "mechanic",
+      "voice": "A boy who lives inside his own head. A pure, unadulterated, 100 percent geek. An outstanding mechanic.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 28,
+      "jp": "國分政昭",
+      "en": "Masaaki Kokubu",
+      "gender": "male",
+      "alias": "Old Man",
+      "role": "former tanker",
+      "voice": "Easygoing, shrewd and a little worried he acts too old. A nice guy who's said to be a master of both shogi and Go.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 29,
+      "jp": "先内剣",
+      "en": "Ken Sakunai",
+      "gender": "male",
+      "alias": null,
+      "role": "soldier",
+      "voice": "A soldier so good you'd never know he's blind. Strangely mature, he lacks the spark of youth.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 30,
+      "jp": "荒木雪子",
+      "en": "Yukiko Araki",
+      "gender": "female",
+      "alias": null,
+      "role": "caregiver",
+      "voice": "Quiet and timid to the point of self-abasement. She finds purpose in tending to everyone else's needs.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 31,
+      "jp": "斎藤奈津子",
+      "en": "Natsuko Saito",
+      "gender": "female",
+      "alias": null,
+      "role": "platoon member",
+      "voice": "The platoon's walking disaster. Always cheerful, she churns out one lethal, megaton blunder after another.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 32,
+      "jp": "芝村英吏",
+      "en": "Eiri Shibamura",
+      "gender": "male",
+      "alias": null,
+      "role": "strategist",
+      "voice": "The platoon's finest strategist. He tries to be the very model of a Shibamura.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 33,
+      "jp": "紅・エステル・ヴァラ",
+      "en": "Huang Estelle Vara",
+      "gender": "female",
+      "alias": null,
+      "role": "mountain cavalry",
+      "voice": "A girl from the mainland. Her limited Japanese makes it hard for her to communicate.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 34,
+      "jp": "牧原倖",
+      "en": "Yuki Makihara",
+      "gender": "male",
+      "alias": null,
+      "role": "scout",
+      "voice": "A boy from the lab who lives in a world of fairy tales. He was once a prodigy with a brilliant future.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 35,
+      "jp": "牧原輝春",
+      "en": "Hikaru Makihara",
+      "gender": "female",
+      "alias": null,
+      "role": "Yuki's twin",
+      "voice": "Yuki Makihara's younger twin sister. She struggles with how much he's changed but bravely tries to protect him.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 36,
+      "jp": "結城火焔",
+      "en": "Kaen Yuki",
+      "gender": "female",
+      "alias": null,
+      "role": "mountain cavalry",
+      "voice": "Her burning passion for justice just went and EXPLODED! Friendship is on fire! Evil's going down!",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 37,
+      "jp": "神海那美",
+      "en": "Nami Komi",
+      "gender": "female",
+      "alias": null,
+      "role": "medic",
+      "voice": "A cute medic in glasses. Her love of humanity extends to every wounded soul.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 38,
+      "jp": "伯爵",
+      "en": "The Countess",
+      "gender": "female",
+      "alias": "Toko Saginomiya",
+      "role": "instructor and sponsor",
+      "voice": "Stern and direct",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 39,
+      "jp": "風間東二",
+      "en": "Toji Kazama",
+      "gender": "male",
+      "alias": null,
+      "role": "sergeant",
+      "voice": "Gruff",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 40,
+      "jp": "善行忠孝",
+      "en": "Tadataka Zengyo",
+      "gender": "male",
+      "alias": "Class President",
+      "role": "commander",
+      "voice": "He looks like a nobody, but this brilliant commander once held the Kumamoto front.",
+      "sources": [
+        "disc",
+        "march",
+        "zengyo"
+      ]
+    },
+    {
+      "id": 41,
+      "jp": "石津萌",
+      "en": "Moe Ishizu",
+      "gender": "female",
+      "alias": null,
+      "role": "medic",
+      "voice": "A medic who quietly sustained the troops in the fierce fighting at Kumamoto. She looks gloomy but is upbeat and likable.",
+      "sources": [
+        "disc",
+        "march"
+      ]
+    },
+    {
+      "id": 42,
+      "jp": "滝川陽平",
+      "en": "Yohei Takigawa",
+      "gender": "male",
+      "alias": null,
+      "role": "ace pilot",
+      "voice": "An ace pilot famed for his kill count at Kumamoto. Simple, carefree and just the right amount of stupid.",
+      "sources": [
+        "disc",
+        "march"
+      ]
+    },
+    {
+      "id": 43,
+      "jp": "芝村舞",
+      "en": "Mai Shibamura",
+      "gender": "female",
+      "alias": null,
+      "role": "ace pilot",
+      "voice": "The electronic priestess-queen. Princess to Atsushi the Blue and a super ace.",
+      "sources": [
+        "disc",
+        "march"
+      ]
+    },
+    {
+      "id": 44,
+      "jp": "佐久間誠司",
+      "en": "Seiji Sakuma",
+      "gender": "male",
+      "alias": null,
+      "role": "student",
+      "voice": "A lying, boastful pleasure seeker. Foul-mouthed and crude as he is, this boy is pure, honest and upright at heart.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 45,
+      "jp": "田島順一",
+      "en": "Junichi Tajima",
+      "gender": "male",
+      "alias": null,
+      "role": "soldier",
+      "voice": "A mysterious boy with superhuman gifts. He puts them to good use in battle. A little affected and fond of sarcasm.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 46,
+      "jp": "蔵野みずほ",
+      "en": "Mizuho Kurano",
+      "gender": "female",
+      "alias": null,
+      "role": "sharpshooter",
+      "voice": "She loves stargazing. Her mind drifts among the stars as she awaits her Little Prince. A first-rate sniper.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 47,
+      "jp": "武田裕和",
+      "en": "Hirokazu Takeda",
+      "gender": "male",
+      "alias": null,
+      "role": "soldier",
+      "voice": "A soldier devoted to cooking and martial arts. A true warrior who trains body and mind through restraint and moderation.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 48,
+      "jp": "辻野友美",
+      "en": "Tomomi Tsujino",
+      "gender": "female",
+      "alias": null,
+      "role": "runner",
+      "voice": "A healthy island girl who loves to run. She races all over the island, determined to stay cheerful in these bleak times.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 49,
+      "jp": "鈴木俊郎",
+      "en": "Toshiro Suzuki",
+      "gender": "male",
+      "alias": null,
+      "role": "gourmet",
+      "voice": "A fat boy with apple cheeks. He hunts down fine food and is ready to live and die for it.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 50,
+      "jp": "松尾健太郎",
+      "en": "Kentaro Matsuo",
+      "gender": "male",
+      "alias": null,
+      "role": "student",
+      "voice": "A lazy boy who dreams of being the world's strongest. A born optimist, he hates work but truly believes it'll all work out.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 51,
+      "jp": "田上由加里",
+      "en": "Yukari Tagami",
+      "gender": "female",
+      "alias": null,
+      "role": "observer",
+      "voice": "A serious, prickly girl devoted to study. She sees her father in the telescope and works hard to make the observations a success.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 52,
+      "jp": "飛子室アズサ",
+      "en": "Azusa Hikomuro",
+      "gender": "female",
+      "alias": null,
+      "role": "student",
+      "voice": "A lonely girl. She's shut everyone out and tries to be as invisible as the air itself.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 53,
+      "jp": "小野真義",
+      "en": "Masayoshi Ono",
+      "gender": "male",
+      "alias": "Maggie",
+      "role": "junior platoon member",
+      "voice": "Maggie is a cheerful crybaby. The youngest in the platoon, he wants to seem grown up. He collects all things frog-related.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 54,
+      "jp": "古関里美",
+      "en": "Satomi Kozeki",
+      "gender": "female",
+      "alias": null,
+      "role": "self-appointed guardian",
+      "voice": "Huge for a girl, a maiden at heart. She loves bows, ringlets and her platoon. She sees herself as Masayoshi Ono's guardian.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 55,
+      "jp": "石塚弘",
+      "en": "Hiroshi Ishizuka",
+      "gender": "male",
+      "alias": null,
+      "role": "former navy officer",
+      "voice": "An honorable former navy man. He doubts the need for a stargazing unit but works doggedly to do his duty.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 56,
+      "jp": "山本えりす",
+      "en": "Erisu Yamamoto",
+      "gender": "female",
+      "alias": null,
+      "role": "student",
+      "voice": "A girl of American descent. Clingy, selfish and moody. In a word, a brat.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 57,
+      "jp": "大塚浩二",
+      "en": "Koji Otsuka",
+      "gender": "male",
+      "alias": null,
+      "role": "air traffic controller",
+      "voice": "A taciturn air traffic controller. He's also an athlete with an abiding love of baseball.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 58,
+      "jp": "中山千恵",
+      "en": "Chie Nakayama",
+      "gender": "female",
+      "alias": null,
+      "role": "student",
+      "voice": "A freckled, innocent girl. She acts cheerful but sometimes seems to hint at more.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 59,
+      "jp": "篠山瀬利恵",
+      "en": "Serie Shinoyama",
+      "gender": "female",
+      "alias": null,
+      "role": "student",
+      "voice": "A redheaded bombshell. Her keen interest in love may come from growing up with a no-good dad and a captivating mom.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 60,
+      "jp": "永野英太郎",
+      "en": "Eitaro Nagano",
+      "gender": "male",
+      "alias": null,
+      "role": "officer",
+      "voice": "Mr. By-the-Book lives by one maxim. 'Regulations are everything.' He sticks to the rules with mindless rigidity.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 61,
+      "jp": "嶋丈晴",
+      "en": "Takeharu Shima",
+      "gender": "male",
+      "alias": null,
+      "role": "mechanic and designer",
+      "voice": "A saint and a god among mechanics, and a genius arms designer. Few can fathom his curiosity or his odd way of speaking.",
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 62,
+      "jp": "シマシマ",
+      "en": "Shimashima",
+      "gender": null,
+      "alias": null,
+      "role": "animal companion",
+      "voice": null,
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 63,
+      "jp": "都綾子",
+      "en": "Ayako Miyako",
+      "gender": "female",
+      "alias": null,
+      "role": "school doctor",
+      "voice": null,
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 64,
+      "jp": "大迫太平",
+      "en": "Taihei Osako",
+      "gender": "male",
+      "alias": null,
+      "role": "islander",
+      "voice": null,
+      "sources": [
+        "disc",
+        "roster",
+        "bandai"
+      ]
+    },
+    {
+      "id": 65,
+      "jp": "若宮康光",
+      "en": "Yasumitsu Wakamiya",
+      "gender": "male",
+      "alias": null,
+      "role": "tank escort",
+      "voice": "A fine tank escort on the Kumamoto front. His superb physique inspires unusual trust.",
+      "sources": [
+        "disc",
+        "march"
+      ]
+    },
+    {
+      "id": 66,
+      "jp": "原素子",
+      "en": "Motoko Hara",
+      "gender": "female",
+      "alias": null,
+      "role": "mechanic",
+      "voice": "This slender mechanic single-handedly kept the Kumamoto front going. A queen who works tirelessly to hone her feminine charms.",
+      "sources": [
+        "disc",
+        "march"
+      ]
+    },
+    {
+      "id": 67,
+      "jp": "森精華",
+      "en": "Seika Mori",
+      "gender": "female",
+      "alias": null,
+      "role": "mechanic",
+      "voice": "Motoko Hara's right hand in maintenance and Daisuke Akane's elder stepsister. Driven and headstrong, she struggled socially.",
+      "sources": [
+        "disc",
+        "march"
+      ]
+    },
+    {
+      "id": 68,
+      "jp": "茜大介",
+      "en": "Daisuke Akane",
+      "gender": "male",
+      "alias": null,
+      "role": "strategist",
+      "voice": "A shrewd survivor of the Kumamoto battles. He'll use any means to get his way. He once swore revenge on the Shibamura clan.",
+      "sources": [
+        "disc",
+        "march"
+      ]
+    }
+  ]
+}

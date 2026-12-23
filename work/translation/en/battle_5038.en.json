@@ -1,0 +1,23 @@
+{
+ "0": "<unit> destroyed!",
+ "1": "<fullname> is dead!",
+ "2": "Enemy reinforcements have arrived!",
+ "3": "Artillery support commencing!",
+ "4": "Artillery support attack complete.",
+ "5": "Air support commencing!",
+ "6": "Air support attack complete.",
+ "7": "All forces ordered to retreat!",
+ "8": "The enemy has begun to retreat!",
+ "9": "20 percent of the enemy destroyed!",
+ "10": "Friendly forces have taken losses!",
+ "11": "Breakthrough 40 percent complete!",
+ "12": "Breakthrough 60 percent complete!",
+ "13": "Breakthrough 80 percent complete!",
+ "14": "Defenses 20 percent destroyed!",
+ "15": "Defenses 40 percent destroyed!",
+ "16": "Defenses 60 percent destroyed!",
+ "17": "<num> civilians rescued!",
+ "18": "All civilians rescued!",
+ "19": "20 percent of enemies got through!",
+ "20": "40 percent of enemies got through!"
+}

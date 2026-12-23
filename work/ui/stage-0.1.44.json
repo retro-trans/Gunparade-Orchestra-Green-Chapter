@@ -1,0 +1,214 @@
+{
+  "build": "0.1.44",
+  "resolution": [
+    640,
+    480
+  ],
+  "coordinates": "x, y, width, height",
+  "issues": [
+    {
+      "id": "QA1",
+      "source": "clean",
+      "description": "Willpower text touches the first 1 of 120/120. Shorten to Will. or shift the figures.",
+      "box": [
+        374,
+        157,
+        208,
+        27
+      ],
+      "file": "20261223_172758_613804_qa44_stats.png"
+    },
+    {
+      "id": "QA2",
+      "source": "clean",
+      "description": "Japanese subtitle inside the title logo. Confirm whether to keep the original branding.",
+      "box": [
+        162,
+        279,
+        243,
+        31
+      ],
+      "file": "20261223_172719_130813_qa44_transfer2.png"
+    },
+    {
+      "id": "QA3",
+      "source": "clean",
+      "description": "The center caption reads “They are / Average / Bond”. Bond also protrudes past the panel edge. Use one caption such as Bond with the live rating underneath.",
+      "box": [
+        234,
+        337,
+        180,
+        83
+      ],
+      "file": "20261223_173211_529111_qa44_relations.png"
+    },
+    {
+      "id": "QA4",
+      "source": "clean",
+      "description": "Medals nearly touches both edges of the header badge. Leave padding.",
+      "box": [
+        16,
+        105,
+        50,
+        24
+      ],
+      "file": "20261223_173440_478488_qa44_tab2.png"
+    },
+    {
+      "id": "QA5",
+      "source": "alert",
+      "description": "Kanata S shows ９７式突撃銃 under Arms. Verify against the Type 97 assault rifle entry.",
+      "box": [
+        351,
+        98,
+        185,
+        24
+      ],
+      "file": "20261223_173737_138306_qa44_freshgear.png"
+    },
+    {
+      "id": "QA6",
+      "source": "alert",
+      "description": "Japanese mount names including グリンガム, クイーンオブハート, バルト, ブラック and 健司. Check which names are editable.",
+      "box": [
+        43,
+        120,
+        185,
+        148
+      ],
+      "file": "20261223_173741_250901_qa44_vehicle.png"
+    },
+    {
+      "id": "QA7",
+      "source": "alert",
+      "description": "T95 AA Vehicle shows ２０mmガトリング砲.",
+      "box": [
+        350,
+        98,
+        202,
+        25
+      ],
+      "file": "20261223_173748_671892_qa44_aa.png"
+    },
+    {
+      "id": "QA8",
+      "source": "alert",
+      "description": "Mount details show a Japanese name and type and mixed Nue爪撃 and Nue爪斬 weapon names.",
+      "box": [
+        14,
+        14,
+        306,
+        197
+      ],
+      "file": "20261223_173754_809276_qa44_mountlast.png"
+    },
+    {
+      "id": "QA9",
+      "source": "alert",
+      "description": "T92 IFV shows ２５mm機関砲 and 対空誘導弾（６）.",
+      "box": [
+        125,
+        154,
+        183,
+        60
+      ],
+      "file": "20261223_173843_362552_qa44_tank.png"
+    },
+    {
+      "id": "QA10",
+      "source": "alert",
+      "description": "Four armor headers collide and Sloped Armor is lost at the right edge. Repeat on the Nue mount.",
+      "box": [
+        330,
+        153,
+        310,
+        59
+      ],
+      "file": "20261223_173845_569097_qa44_tanksub.png"
+    },
+    {
+      "id": "QA11",
+      "source": "alert",
+      "description": "Ground wraps into acceleration, Normal strands its last letter, and the speed units touch the label.",
+      "box": [
+        37,
+        156,
+        282,
+        226
+      ],
+      "file": "20261223_173845_569097_qa44_tanksub.png"
+    },
+    {
+      "id": "QA12",
+      "source": "alert",
+      "description": "Direct wraps into Area. Range and its unit overlap. Also occurs on the Nue.",
+      "box": [
+        25,
+        262,
+        292,
+        79
+      ],
+      "file": "20261223_173848_701862_qa44_tankarms.png"
+    },
+    {
+      "id": "QA13",
+      "source": "alert",
+      "description": "Ammo Type shows ミサイル. Arcing wraps over Frag Damage with cyan blocks. Check the glyphs on another renderer.",
+      "box": [
+        199,
+        133,
+        120,
+        207
+      ],
+      "file": "20261223_173855_920162_qa44_missile.png"
+    },
+    {
+      "id": "QA14",
+      "source": "alert",
+      "description": "Cost Influence is awkward. Prefer Influence Cost. The Class Limit tags elsewhere use Rush for Assault.",
+      "box": [
+        395,
+        348,
+        230,
+        42
+      ],
+      "file": "20261223_173728_210128_qa44_freshclass.png"
+    },
+    {
+      "id": "QA15",
+      "source": "alert",
+      "description": "Four HUD cards use Japanese surnames. The player card correctly reads Miki Kinjo.",
+      "box": [
+        273,
+        346,
+        311,
+        38
+      ],
+      "file": "20261223_173957_007238_qa44_maplive.png"
+    },
+    {
+      "id": "QA16",
+      "source": "alert",
+      "description": "Full Map also shows 牧原, 芝村, 源 and 竜造寺. Enemy Force touches the emblem.",
+      "box": [
+        398,
+        94,
+        99,
+        255
+      ],
+      "file": "20261223_173954_891989_qa44_hudlive.png"
+    },
+    {
+      "id": "QA17",
+      "source": "alert",
+      "description": "Controls legend has a stray horizontal mark between the Select and Start icons. Check the sheet at native scale.",
+      "box": [
+        238,
+        314,
+        60,
+        22
+      ],
+      "file": "20261223_174101_205699_qa44_battleback.png"
+    }
+  ]
+}

@@ -1,0 +1,5369 @@
+{
+  "version": "0.1.44",
+  "resolution": [
+    640,
+    480
+  ],
+  "coordinates": "Approximate [x, y, width, height] in native PCSX2 screenshots, origin at top left. Text widths are advances. Story and map samples come from the same translation before the final dialogue-only spacing fix.",
+  "screens": [
+    {
+      "file": "20261222_092225_794714_v0143_normal_inventory.png",
+      "mode": "Normal 0.1.43 ISO after the opening movie",
+      "items": [
+        {
+          "id": "title:new",
+          "box": [
+            49,
+            69,
+            192,
+            36
+          ]
+        },
+        {
+          "id": "title:continue",
+          "box": [
+            49,
+            111,
+            192,
+            36
+          ]
+        }
+      ]
+    },
+    {
+      "file": "20261222_090037_667520_v0140_statushelp.png",
+      "mode": "Status help after the first morning of class",
+      "items": [
+        {
+          "id": "help:0:title",
+          "box": [
+            327,
+            149,
+            275,
+            24
+          ]
+        },
+        {
+          "id": "help:0:body",
+          "box": [
+            336,
+            184,
+            268,
+            231
+          ]
+        }
+      ]
+    },
+    {
+      "file": "20261222_090046_638013_v0140_items1.png",
+      "mode": "Inventory during the first lunch break",
+      "items": [
+        {
+          "id": "Cheongsam",
+          "box": [
+            20,
+            134,
+            334,
+            31
+          ]
+        },
+        {
+          "id": "description",
+          "box": [
+            47,
+            360,
+            555,
+            60
+          ]
+        }
+      ]
+    },
+    {
+      "file": "20261222_090101_279005_v0140_lariat.png",
+      "mode": "Inventory during the first lunch break",
+      "items": [
+        {
+          "id": "Lariat Weekly",
+          "box": [
+            20,
+            166,
+            334,
+            31
+          ]
+        },
+        {
+          "id": "description",
+          "box": [
+            47,
+            360,
+            555,
+            60
+          ]
+        }
+      ]
+    },
+    {
+      "file": "20261222_090104_340470_v0140_fan.png",
+      "mode": "Inventory during the first lunch break",
+      "items": [
+        {
+          "id": "Giant Paper Fan",
+          "box": [
+            20,
+            198,
+            334,
+            31
+          ]
+        },
+        {
+          "id": "description",
+          "box": [
+            47,
+            360,
+            555,
+            60
+          ]
+        }
+      ]
+    },
+    {
+      "file": "20261222_085859_560465_v0140_lunch4.png",
+      "mode": "Cafeteria before widening. Second option clipped.",
+      "items": [
+        {
+          "id": "choice:160",
+          "box": [
+            63,
+            126,
+            248,
+            36
+          ]
+        }
+      ]
+    },
+    {
+      "file": "20261222_085940_749545_v0140_gen40.png",
+      "mode": "First impressions before widening. Name and choice issues.",
+      "items": [
+        {
+          "id": "impression:old",
+          "box": [
+            63,
+            87,
+            250,
+            230
+          ]
+        }
+      ]
+    },
+    {
+      "file": "20261222_090417_800748_v0141_miki41.png",
+      "mode": "Fresh 0.1.41 start with Miki Kinjo",
+      "items": [
+        {
+          "id": "settings:title",
+          "box": [
+            31,
+            19,
+            157,
+            29
+          ]
+        }
+      ]
+    },
+    {
+      "file": "20261222_090934_175761_v0141_town41.png",
+      "mode": "Scenario 001 in 0.1.41",
+      "items": [
+        {
+          "id": "choice:town",
+          "box": [
+            62,
+            126,
+            244,
+            34
+          ]
+        }
+      ]
+    },
+    {
+      "file": "20261222_091042_982893_v0141_impressions.png",
+      "mode": "0.1.41 first impressions before the menu code change",
+      "items": [
+        {
+          "id": "heading",
+          "box": [
+            36,
+            16,
+            180,
+            29
+          ]
+        },
+        {
+          "id": "answers",
+          "box": [
+            62,
+            89,
+            246,
+            228
+          ]
+        },
+        {
+          "id": "question",
+          "box": [
+            48,
+            356,
+            328,
+            29
+          ]
+        }
+      ]
+    },
+    {
+      "file": "20261222_091212_837696_v0141_preview34.png",
+      "mode": "Preview with live width field set to 34",
+      "items": [
+        {
+          "id": "answers",
+          "box": [
+            62,
+            89,
+            414,
+            228
+          ]
+        }
+      ]
+    },
+    {
+      "file": "20261222_091519_397199_v0143_preview_troops.png",
+      "mode": "0.1.43 width code in a copied 0.1.41 state",
+      "items": [
+        {
+          "id": "choice:meet",
+          "box": [
+            75,
+            89,
+            412,
+            32
+          ]
+        },
+        {
+          "id": "choice:decline",
+          "box": [
+            63,
+            127,
+            415,
+            33
+          ]
+        }
+      ]
+    },
+    {
+      "file": "20261222_091824_022111_v0143_preview_laugh2.png",
+      "mode": "0.1.43 width code in a copied 0.1.40 cafeteria state",
+      "items": [
+        {
+          "id": "choice:160",
+          "box": [
+            63,
+            127,
+            415,
+            33
+          ]
+        }
+      ]
+    },
+    {
+      "file": "20261222_091852_729566_v0143_preview_response.png",
+      "mode": "Kenji responds after the player picks the second option",
+      "items": [
+        {
+          "id": "speaker",
+          "box": [
+            55,
+            275,
+            97,
+            26
+          ]
+        },
+        {
+          "id": "reply",
+          "box": [
+            48,
+            322,
+            546,
+            82
+          ]
+        }
+      ]
+    },
+    {
+      "file": "20261216_083733_262962_v0127_preview_itemtitle.png",
+      "mode": "Title redraw with two item keys in a copied state",
+      "items": [
+        {
+          "id": "item-56",
+          "box": [
+            48,
+            68,
+            192,
+            36
+          ],
+          "advance_px": [
+            172
+          ],
+          "glyphs": [
+            17
+          ],
+          "overlaps": 0,
+          "gap_sum": 12
+        },
+        {
+          "id": "item-77",
+          "box": [
+            48,
+            111,
+            192,
+            36
+          ],
+          "advance_px": [
+            172
+          ],
+          "glyphs": [
+            15
+          ],
+          "overlaps": 0,
+          "gap_sum": 12
+        }
+      ]
+    },
+    {
+      "file": "20261216_083908_828869_v0127_preview_befriend.png",
+      "mode": "Tent preview. Asking the listener to befriend Estelle",
+      "items": [
+        {
+          "id": "11074:001105",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "203B": 25,
+            "203A": 33
+          },
+          "advance_px": [
+            534
+          ],
+          "glyphs": [
+            35
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_083914_677058_v0127_preview_getalong.png",
+      "mode": "Tent preview. Scipio asks the two to get along",
+      "items": [
+        {
+          "id": "11074:001bc8",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "203A": 33
+          },
+          "advance_px": [
+            536,
+            126
+          ],
+          "glyphs": [
+            39,
+            13
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_083922_858881_v0127_preview_introcat.png",
+      "mode": "Tent preview. Requesting an introduction to Estelle",
+      "items": [
+        {
+          "id": "11075:0011ea",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "204B": 25,
+            "204A": 33
+          },
+          "advance_px": [
+            550
+          ],
+          "glyphs": [
+            37
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_083928_791731_v0127_preview_know.png",
+      "mode": "Tent preview. Getting to know Estelle",
+      "items": [
+        {
+          "id": "11075:0020bf",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "204A": 33
+          },
+          "advance_px": [
+            548
+          ],
+          "glyphs": [
+            43
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_083937_073331_v0127_preview_givecat.png",
+      "mode": "Tent preview. Offering a magazine",
+      "items": [
+        {
+          "id": "11076:001046",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "205B": 25
+          },
+          "advance_px": [
+            360
+          ],
+          "glyphs": [
+            33
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_083942_947979_v0127_preview_givesci.png",
+      "mode": "Tent preview. Scipio offers the magazine",
+      "items": [
+        {
+          "id": "11076:0018d5",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {},
+          "advance_px": [
+            392
+          ],
+          "glyphs": [
+            42
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_083951_644943_v0127_preview_thankcat.png",
+      "mode": "Tent preview. Thanking Estelle",
+      "items": [
+        {
+          "id": "11076:002256",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "055A": 25,
+            "055B": 33
+          },
+          "advance_px": [
+            550
+          ],
+          "glyphs": [
+            37
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_083957_575609_v0127_preview_giftout.png",
+      "mode": "Tent preview. Gift between two long names",
+      "items": [
+        {
+          "id": "11076:002aed",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "191B": 33,
+            "191C": 52
+          },
+          "advance_px": [
+            444,
+            272
+          ],
+          "glyphs": [
+            22,
+            28
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_083817_203220_v0127_preview_tradecat.png",
+      "mode": "Tent preview. Two 166-pixel labels with Scipio",
+      "items": [
+        {
+          "id": "11077:00110a",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "206C": 25
+          },
+          "advance_px": [
+            536
+          ],
+          "glyphs": [
+            51
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_083823_046016_v0127_preview_tradesci.png",
+      "mode": "Tent preview. The proposed trade",
+      "items": [
+        {
+          "id": "11077:001a01",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {},
+          "advance_px": [
+            476,
+            406
+          ],
+          "glyphs": [
+            52,
+            40
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_083839_473581_v0127_preview_tradelong.png",
+      "mode": "Tent preview. A 56-byte offer",
+      "items": [
+        {
+          "id": "11077:001058",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {},
+          "advance_px": [
+            534
+          ],
+          "glyphs": [
+            56
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_083845_697631_v0127_preview_tradeout.png",
+      "mode": "Tent preview. Both item names on the receipt",
+      "items": [
+        {
+          "id": "11077:00211a",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {},
+          "advance_px": [
+            228,
+            356
+          ],
+          "glyphs": [
+            24,
+            35
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_083854_133830_v0127_preview_tradebird.png",
+      "mode": "Tent preview. Two more 166-pixel labels with Penguin",
+      "items": [
+        {
+          "id": "11077:001160",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "206C": 17
+          },
+          "advance_px": [
+            536
+          ],
+          "glyphs": [
+            48
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_083900_358798_v0127_preview_apology.png",
+      "mode": "Tent preview. Penguin apologizes",
+      "items": [
+        {
+          "id": "11078:000447",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "207A": 17
+          },
+          "advance_px": [
+            344
+          ],
+          "glyphs": [
+            29
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_075516_027359_v0126_preview_uneasy.png",
+      "mode": "Tent preview. Opening the breakup conversation",
+      "items": [
+        {
+          "id": "11068:000cb3",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "197A": 33
+          },
+          "advance_px": [
+            446,
+            222
+          ],
+          "glyphs": [
+            31,
+            21
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_075521_947216_v0126_preview_split.png",
+      "mode": "Tent preview. Breakup with the two longest names",
+      "items": [
+        {
+          "id": "11068:003852",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "915A": 33,
+            "915B": 52
+          },
+          "advance_px": [
+            518
+          ],
+          "glyphs": [
+            31
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_075534_333868_v0126_preview_over.png",
+      "mode": "Tent preview. One partner considers it over",
+      "items": [
+        {
+          "id": "11068:009ce7",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "089A": 33,
+            "089B": 52
+          },
+          "advance_px": [
+            240,
+            514,
+            100
+          ],
+          "glyphs": [
+            16,
+            37,
+            10
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_075540_210841_v0126_preview_dating.png",
+      "mode": "Tent preview. The other believes they are dating",
+      "items": [
+        {
+          "id": "11068:009d26",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "089A": 33,
+            "089B": 52
+          },
+          "advance_px": [
+            336,
+            396,
+            162
+          ],
+          "glyphs": [
+            20,
+            30,
+            18
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_075552_024180_v0126_preview_borrow.png",
+      "mode": "Tent preview. Borrowing with ten test digits",
+      "items": [
+        {
+          "id": "11069:001de5",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {},
+          "advance_px": [
+            552
+          ],
+          "glyphs": [
+            43
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_075557_921283_v0126_preview_collect.png",
+      "mode": "Tent preview. Collection with ten test digits",
+      "items": [
+        {
+          "id": "11070:00197e",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {},
+          "advance_px": [
+            548
+          ],
+          "glyphs": [
+            42
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_075616_992798_v0126_preview_returncash.png",
+      "mode": "Tent preview. Repayment on request",
+      "items": [
+        {
+          "id": "11070:002bac",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "093B": 18
+          },
+          "advance_px": [
+            524
+          ],
+          "glyphs": [
+            32
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_075622_856318_v0126_preview_repay.png",
+      "mode": "Tent preview. Voluntary repayment",
+      "items": [
+        {
+          "id": "11071:001419",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "093B": 18
+          },
+          "advance_px": [
+            524
+          ],
+          "glyphs": [
+            32
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_075631_884247_v0126_preview_buddha.png",
+      "mode": "Tent preview. Thanking Estelle",
+      "items": [
+        {
+          "id": "11070:001d1a",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "093B": 33
+          },
+          "advance_px": [
+            338
+          ],
+          "glyphs": [
+            36
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_075637_777205_v0126_preview_estellecash.png",
+      "mode": "Tent preview. Repaying Estelle",
+      "items": [
+        {
+          "id": "11071:001419",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "093B": 33
+          },
+          "advance_px": [
+            470
+          ],
+          "glyphs": [
+            34
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_075646_538534_v0126_preview_maintenance.png",
+      "mode": "Tent preview. Keeping the current pace",
+      "items": [
+        {
+          "id": "11072:000c9a",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {},
+          "advance_px": [
+            462
+          ],
+          "glyphs": [
+            45
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_075652_513678_v0126_preview_statorder.png",
+      "mode": "Tent preview. Widest padded training result",
+      "items": [
+        {
+          "id": "11073:000c9a",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {},
+          "advance_px": [
+            396,
+            218
+          ],
+          "glyphs": [
+            43,
+            24
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_075701_358641_v0126_preview_skillorder.png",
+      "mode": "Tent preview. Original skill key and English suffix",
+      "items": [
+        {
+          "id": "11073:000c9a",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {},
+          "advance_px": [
+            374,
+            218
+          ],
+          "glyphs": [
+            37,
+            24
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_075707_231990_v0126_preview_refuseorder.png",
+      "mode": "Tent preview. Challenging an order",
+      "items": [
+        {
+          "id": "11073:001bcf",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {},
+          "advance_px": [
+            440
+          ],
+          "glyphs": [
+            45
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_072347_863632_v0125_preview_condition.png",
+      "mode": "Tent preview. Feeling well",
+      "items": [
+        {
+          "id": "11061:0013b9",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "094D": 33
+          },
+          "advance_px": [
+            448
+          ],
+          "glyphs": [
+            32
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_072353_754432_v0125_preview_askcrush.png",
+      "mode": "Tent preview. Asking about a crush",
+      "items": [
+        {
+          "id": "11062:0005d7",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "189A": 25,
+            "189B": 33
+          },
+          "advance_px": [
+            496
+          ],
+          "glyphs": [
+            31
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_072411_478518_v0125_preview_shy.png",
+      "mode": "Tent preview. The listener is the crush",
+      "items": [
+        {
+          "id": "11062:001d0c",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "094D": 33
+          },
+          "advance_px": [
+            390,
+            104,
+            214
+          ],
+          "glyphs": [
+            25,
+            11,
+            21
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_072417_272802_v0125_preview_askgift.png",
+      "mode": "Tent preview. Asking about preferences",
+      "items": [
+        {
+          "id": "11063:0004e5",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "190A": 25,
+            "190B": 33
+          },
+          "advance_px": [
+            506
+          ],
+          "glyphs": [
+            32
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_072425_619561_v0125_preview_preference.png",
+      "mode": "Tent preview. Widest category",
+      "items": [
+        {
+          "id": "11063:001bcb",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "094D": 33
+          },
+          "advance_px": [
+            544,
+            172
+          ],
+          "glyphs": [
+            40,
+            18
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_072431_458205_v0125_preview_self.png",
+      "mode": "Tent preview. Asking for an opinion",
+      "items": [
+        {
+          "id": "11064:000517",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "192A": 25
+          },
+          "advance_px": [
+            388
+          ],
+          "glyphs": [
+            33
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_072439_927529_v0125_preview_rating.png",
+      "mode": "Tent preview. Widest friendship rating",
+      "items": [
+        {
+          "id": "11064:001cfc",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "094D": 33,
+            "094E": 52
+          },
+          "advance_px": [
+            494,
+            202
+          ],
+          "glyphs": [
+            27,
+            19
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_072445_746973_v0125_preview_fiery.png",
+      "mode": "Tent preview. Future advice",
+      "items": [
+        {
+          "id": "11065:000fb9",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "098A": 33
+          },
+          "advance_px": [
+            322,
+            460,
+            102
+          ],
+          "glyphs": [
+            18,
+            45,
+            10
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_072453_851109_v0125_preview_romance.png",
+      "mode": "Tent preview. Romance question",
+      "items": [
+        {
+          "id": "11066:000c6b",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "194A": 33
+          },
+          "advance_px": [
+            510
+          ],
+          "glyphs": [
+            36
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_072459_699482_v0125_preview_workadvice.png",
+      "mode": "Tent preview. Work question",
+      "items": [
+        {
+          "id": "11067:000c67",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "195A": 33
+          },
+          "advance_px": [
+            534
+          ],
+          "glyphs": [
+            39
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_072507_771426_v0125_preview_listen.png",
+      "mode": "Tent preview. Relationship advice",
+      "items": [
+        {
+          "id": "11066:000ea2",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "098A": 33
+          },
+          "advance_px": [
+            322,
+            430,
+            102
+          ],
+          "glyphs": [
+            18,
+            44,
+            10
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_072513_629034_v0125_preview_willpower.png",
+      "mode": "Tent preview. Work advice",
+      "items": [
+        {
+          "id": "11067:001144",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "098A": 33
+          },
+          "advance_px": [
+            322,
+            408,
+            102
+          ],
+          "glyphs": [
+            18,
+            44,
+            10
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_065404_651235_v0124_preview_challenge.png",
+      "mode": "Tent preview. Animal challenge",
+      "items": [
+        {
+          "id": "11057:001fb6",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "090A": 25,
+            "090B": 33
+          },
+          "advance_px": [
+            466
+          ],
+          "glyphs": [
+            27
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_065410_541534_v0124_preview_prize.png",
+      "mode": "Tent preview. Prize with catalog item 178",
+      "items": [
+        {
+          "id": "11057:005e7f",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "090A": 25,
+            "090B": 33
+          },
+          "advance_px": [
+            452,
+            314
+          ],
+          "glyphs": [
+            26,
+            15
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_065418_826256_v0124_preview_grab.png",
+      "mode": "Tent preview. Animal wager with 15 test digits",
+      "items": [
+        {
+          "id": "11058:00102a",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "185A": 25
+          },
+          "advance_px": [
+            552
+          ],
+          "glyphs": [
+            29
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_065424_662900_v0124_preview_wager.png",
+      "mode": "Tent preview. Counteroffer with 15 test digits",
+      "items": [
+        {
+          "id": "11058:00201e",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {},
+          "advance_px": [
+            548
+          ],
+          "glyphs": [
+            34
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_065432_785067_v0124_preview_opinion.png",
+      "mode": "Tent preview. Opinion loss",
+      "items": [
+        {
+          "id": "11058:007436",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "090E": 33,
+            "090D": 52
+          },
+          "advance_px": [
+            546
+          ],
+          "glyphs": [
+            34
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_065438_655929_v0124_preview_plea.png",
+      "mode": "Tent preview. Scipio asks for help",
+      "items": [
+        {
+          "id": "11059:000fd9",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "186B": 25,
+            "186A": 33
+          },
+          "advance_px": [
+            534
+          ],
+          "glyphs": [
+            34
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_065452_203030_v0124_preview_boost.png",
+      "mode": "Tent preview. Request with long name",
+      "items": [
+        {
+          "id": "11059:0018be",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "186A": 33
+          },
+          "advance_px": [
+            550,
+            82
+          ],
+          "glyphs": [
+            41,
+            8
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_065458_113668_v0124_preview_support.png",
+      "mode": "Tent preview. Encouragement",
+      "items": [
+        {
+          "id": "11060:00055c",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "187A": 25,
+            "187B": 33
+          },
+          "advance_px": [
+            534
+          ],
+          "glyphs": [
+            34
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_065514_109155_v0124_preview_grateful.png",
+      "mode": "Tent preview. Gratitude",
+      "items": [
+        {
+          "id": "11060:002711",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "055A": 25,
+            "055B": 33
+          },
+          "advance_px": [
+            506
+          ],
+          "glyphs": [
+            31
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_065519_934950_v0124_preview_feeling.png",
+      "mode": "Tent preview. Checking in",
+      "items": [
+        {
+          "id": "11061:0003ec",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "188A": 25,
+            "188B": 33
+          },
+          "advance_px": [
+            528
+          ],
+          "glyphs": [
+            34
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_061925_444600_v0123_real_menu.png",
+      "mode": "Live title menu",
+      "items": [
+        {
+          "id": "title:new",
+          "box": [
+            48,
+            69,
+            192,
+            34
+          ],
+          "label": "New Game"
+        },
+        {
+          "id": "title:continue",
+          "box": [
+            48,
+            112,
+            192,
+            34
+          ],
+          "label": "Continue"
+        }
+      ]
+    },
+    {
+      "file": "20261216_061936_449165_v0123_labels0.png",
+      "mode": "Title preview in a copied state. Training and study labels",
+      "items": [
+        {
+          "id": "preview:Stamina",
+          "box": [
+            48,
+            69,
+            192,
+            34
+          ],
+          "label": "Stamina"
+        },
+        {
+          "id": "preview:Willpower",
+          "box": [
+            48,
+            112,
+            192,
+            34
+          ],
+          "label": "Willpower"
+        }
+      ]
+    },
+    {
+      "file": "20261216_061944_538156_v0123_labels1.png",
+      "mode": "Title preview in a copied state. Training and study labels",
+      "items": [
+        {
+          "id": "preview:Agility",
+          "box": [
+            48,
+            69,
+            192,
+            34
+          ],
+          "label": "Agility"
+        },
+        {
+          "id": "preview:Dexterity",
+          "box": [
+            48,
+            112,
+            192,
+            34
+          ],
+          "label": "Dexterity"
+        }
+      ]
+    },
+    {
+      "file": "20261216_061949_524808_v0123_labels2.png",
+      "mode": "Title preview in a copied state. Training and study labels",
+      "items": [
+        {
+          "id": "preview:Charm",
+          "box": [
+            48,
+            69,
+            192,
+            34
+          ],
+          "label": "Charm"
+        },
+        {
+          "id": "preview:Military",
+          "box": [
+            48,
+            112,
+            192,
+            34
+          ],
+          "label": "Military"
+        }
+      ]
+    },
+    {
+      "file": "20261216_061954_648273_v0123_labels3.png",
+      "mode": "Title preview in a copied state. Training and study labels",
+      "items": [
+        {
+          "id": "preview:World",
+          "box": [
+            48,
+            69,
+            192,
+            34
+          ],
+          "label": "World"
+        },
+        {
+          "id": "preview:History",
+          "box": [
+            48,
+            112,
+            192,
+            34
+          ],
+          "label": "History"
+        }
+      ]
+    },
+    {
+      "file": "20261216_061959_900721_v0123_labels4.png",
+      "mode": "Title preview in a copied state. Training and study labels",
+      "items": [
+        {
+          "id": "preview:Gossip",
+          "box": [
+            48,
+            69,
+            192,
+            34
+          ],
+          "label": "Gossip"
+        },
+        {
+          "id": "preview:Willpower",
+          "box": [
+            48,
+            112,
+            192,
+            34
+          ],
+          "label": "Willpower"
+        }
+      ]
+    },
+    {
+      "file": "20261216_062140_740935_v0123_preview_job.png",
+      "mode": "Tent preview. Working together",
+      "items": [
+        {
+          "id": "11052:0018ba",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "097A": 33
+          },
+          "advance_px": [
+            472
+          ],
+          "glyphs": [
+            34
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_062146_643601_v0123_preview_thanks.png",
+      "mode": "Tent preview. Thanking a coworker",
+      "items": [
+        {
+          "id": "11052:001fd4",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "458B": 33
+          },
+          "advance_px": [
+            500
+          ],
+          "glyphs": [
+            39
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_062154_563885_v0123_preview_training.png",
+      "mode": "Tent preview. Training invitation",
+      "items": [
+        {
+          "id": "11053:0004dd",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "113A": 25
+          },
+          "advance_px": [
+            418
+          ],
+          "glyphs": [
+            37
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_062200_398211_v0123_preview_roar.png",
+      "mode": "Tent preview. Training cheer",
+      "items": [
+        {
+          "id": "11053:007b7d",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {},
+          "advance_px": [
+            242,
+            434,
+            432
+          ],
+          "glyphs": [
+            26,
+            43,
+            45
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_062214_049071_v0123_preview_duty.png",
+      "mode": "Tent preview. Off duty",
+      "items": [
+        {
+          "id": "11054:000c7b",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "163A": 59,
+            "163B": 60
+          },
+          "advance_px": [
+            518
+          ],
+          "glyphs": [
+            39
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_062219_884295_v0123_preview_love.png",
+      "mode": "Tent preview. Love life",
+      "items": [
+        {
+          "id": "11055:000c7d",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "164A": 60,
+            "164B": 59
+          },
+          "advance_px": [
+            528
+          ],
+          "glyphs": [
+            41
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_062228_045008_v0123_preview_shortduty.png",
+      "mode": "Tent preview. Off duty with short names",
+      "items": [
+        {
+          "id": "11054:000c7b",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "163A": 33,
+            "163B": 52
+          },
+          "advance_px": [
+            404
+          ],
+          "glyphs": [
+            41
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_062233_883714_v0123_preview_shortlove.png",
+      "mode": "Tent preview. Love life with short names",
+      "items": [
+        {
+          "id": "11055:000c7d",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "164A": 52,
+            "164B": 33
+          },
+          "advance_px": [
+            414
+          ],
+          "glyphs": [
+            43
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_062242_220788_v0123_preview_scold.png",
+      "mode": "Tent preview. Scipio's reprimand",
+      "items": [
+        {
+          "id": "11056:0005ae",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "183A": 25
+          },
+          "advance_px": [
+            482
+          ],
+          "glyphs": [
+            43
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_062248_108476_v0123_preview_fight.png",
+      "mode": "Tent preview. Challenge",
+      "items": [
+        {
+          "id": "11057:000396",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {},
+          "advance_px": [
+            418,
+            210
+          ],
+          "glyphs": [
+            43,
+            21
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_054354_752692_v0122_live_menu.png",
+      "mode": "Live boot. Startup disclaimer",
+      "items": [
+        {
+          "id": "boot:disclaimer",
+          "box": [
+            183,
+            206,
+            276,
+            74
+          ],
+          "language": "ja"
+        }
+      ]
+    },
+    {
+      "file": "20261216_054433_848664_v0122_live_menu.png",
+      "mode": "Live boot. Title menu",
+      "items": [
+        {
+          "id": "title:new",
+          "box": [
+            48,
+            69,
+            192,
+            34
+          ],
+          "label": "New Game"
+        },
+        {
+          "id": "title:continue",
+          "box": [
+            48,
+            112,
+            192,
+            34
+          ],
+          "label": "Continue"
+        },
+        {
+          "id": "title:controls",
+          "box": [
+            231,
+            435,
+            174,
+            33
+          ],
+          "language": "ja"
+        }
+      ]
+    },
+    {
+      "file": "20261216_054442_691760_v0122_live_transfer.png",
+      "mode": "Live boot. Transfer prompt",
+      "items": [
+        {
+          "id": "transfer:title",
+          "box": [
+            30,
+            21,
+            250,
+            28
+          ],
+          "label": "White Chapter Transfer"
+        },
+        {
+          "id": "transfer:prompt",
+          "box": [
+            48,
+            357,
+            395,
+            34
+          ],
+          "label": "Transfer from White Chapter?"
+        },
+        {
+          "id": "transfer:yes",
+          "box": [
+            448,
+            356,
+            112,
+            34
+          ],
+          "label": "Yes"
+        },
+        {
+          "id": "transfer:no",
+          "box": [
+            448,
+            390,
+            112,
+            32
+          ],
+          "label": "No"
+        },
+        {
+          "id": "transfer:controls",
+          "box": [
+            197,
+            434,
+            249,
+            33
+          ],
+          "language": "ja"
+        }
+      ]
+    },
+    {
+      "file": "20261216_054452_817099_v0122_live_cast.png",
+      "mode": "Live boot. Story type",
+      "items": [
+        {
+          "id": "story:title",
+          "box": [
+            30,
+            21,
+            263,
+            28
+          ],
+          "label": "Select Story Type"
+        },
+        {
+          "id": "story:choice",
+          "box": [
+            48,
+            69,
+            356,
+            34
+          ],
+          "label": "Hero"
+        },
+        {
+          "id": "story:help",
+          "box": [
+            48,
+            357,
+            552,
+            34
+          ],
+          "label": "You're the hero of this fiery adventure!"
+        },
+        {
+          "id": "story:controls",
+          "box": [
+            250,
+            434,
+            156,
+            33
+          ],
+          "language": "ja"
+        }
+      ]
+    },
+    {
+      "file": "20261216_054500_738309_v0122_live_cast.png",
+      "mode": "Live boot. Kenji Gen",
+      "items": [
+        {
+          "id": "cast:role",
+          "box": [
+            69,
+            84,
+            80,
+            39
+          ],
+          "language": "ja"
+        },
+        {
+          "id": "cast:name",
+          "box": [
+            181,
+            90,
+            242,
+            28
+          ],
+          "label": "Kenji Gen",
+          "cast_id": 22
+        },
+        {
+          "id": "cast:profile",
+          "box": [
+            48,
+            333,
+            552,
+            84
+          ],
+          "lines": 3,
+          "line_step": 28
+        },
+        {
+          "id": "cast:controls",
+          "box": [
+            117,
+            432,
+            376,
+            35
+          ],
+          "language": "ja"
+        }
+      ]
+    },
+    {
+      "file": "20261216_054507_158532_v0122_live_miki.png",
+      "mode": "Live boot. Miki Kinjo",
+      "items": [
+        {
+          "id": "cast:role",
+          "box": [
+            69,
+            84,
+            80,
+            39
+          ],
+          "language": "ja"
+        },
+        {
+          "id": "cast:name",
+          "box": [
+            181,
+            90,
+            242,
+            28
+          ],
+          "label": "Miki Kinjo",
+          "cast_id": 23
+        },
+        {
+          "id": "cast:profile",
+          "box": [
+            48,
+            333,
+            552,
+            84
+          ],
+          "lines": 3,
+          "line_step": 28
+        },
+        {
+          "id": "cast:controls",
+          "box": [
+            117,
+            432,
+            376,
+            35
+          ],
+          "language": "ja"
+        }
+      ]
+    },
+    {
+      "file": "20261216_054521_965934_v0122_preview_tab.png",
+      "mode": "Tent preview. Tab as a blank",
+      "items": [
+        {
+          "id": "11043:002e40",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {},
+          "advance_px": [
+            288
+          ],
+          "glyphs": [
+            30
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_054527_809786_v0122_preview_hungry.png",
+      "mode": "Tent preview. Hungry Scipio",
+      "items": [
+        {
+          "id": "11049:0004ac",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "108A": 25
+          },
+          "advance_px": [
+            376
+          ],
+          "glyphs": [
+            32
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_054542_593355_v0122_preview_chicken.png",
+      "mode": "Tent preview. Chicken lunch",
+      "items": [
+        {
+          "id": "11049:0030da",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {},
+          "advance_px": [
+            214,
+            240,
+            426
+          ],
+          "glyphs": [
+            23,
+            29,
+            43
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_054548_422881_v0122_preview_outing.png",
+      "mode": "Tent preview. Sunday outing",
+      "items": [
+        {
+          "id": "11050:000560",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "109A": 25
+          },
+          "advance_px": [
+            470
+          ],
+          "glyphs": [
+            41
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_054556_341433_v0122_preview_mission.png",
+      "mode": "Tent preview. Secret mission",
+      "items": [
+        {
+          "id": "11050:0019bb",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {},
+          "advance_px": [
+            280,
+            464,
+            322
+          ],
+          "glyphs": [
+            28,
+            46,
+            32
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_054602_199553_v0122_preview_study.png",
+      "mode": "Tent preview. Study partners",
+      "items": [
+        {
+          "id": "11051:00190e",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "083A": 33
+          },
+          "advance_px": [
+            486
+          ],
+          "glyphs": [
+            35
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_054610_296942_v0122_preview_pen.png",
+      "mode": "Tent preview. Bending pen",
+      "items": [
+        {
+          "id": "11051:006371",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {},
+          "advance_px": [
+            248,
+            244,
+            188
+          ],
+          "glyphs": [
+            26,
+            27,
+            18
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_054733_141778_v0122_preview_work.png",
+      "mode": "Tent preview. Study wording during work",
+      "items": [
+        {
+          "id": "11052:0004d8",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "112A": 33
+          },
+          "advance_px": [
+            546
+          ],
+          "glyphs": [
+            40
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_051419_473775_v0121_preview_tab.png",
+      "mode": "Tent preview. Tab displayed as stripes",
+      "items": [
+        {
+          "id": "11043:002e40",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {},
+          "advance_px": [
+            288
+          ],
+          "glyphs": [
+            30
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_051425_577896_v0121_preview_warning.png",
+      "mode": "Tent preview. Scipio warns of Estelle",
+      "items": [
+        {
+          "id": "11043:004055",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "122A": 25,
+            "122B": 33
+          },
+          "advance_px": [
+            534
+          ],
+          "glyphs": [
+            35
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_051454_308740_v0121_preview_overheard.png",
+      "mode": "Tent preview. Estelle might hear",
+      "items": [
+        {
+          "id": "11043:004f7d",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "122B": 33
+          },
+          "advance_px": [
+            552
+          ],
+          "glyphs": [
+            44
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_051500_154960_v0121_preview_fan.png",
+      "mode": "Tent preview. A fan cheers",
+      "items": [
+        {
+          "id": "11045:000091",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {},
+          "advance_px": [
+            374
+          ],
+          "glyphs": [
+            39
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_051510_324713_v0121_preview_excited.png",
+      "mode": "Tent preview. Excited Scipio",
+      "items": [
+        {
+          "id": "11047:0003ee",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "364A": 25,
+            "365B": 33
+          },
+          "advance_px": [
+            484
+          ],
+          "glyphs": [
+            30
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_051516_722635_v0121_preview_sunday.png",
+      "mode": "Tent preview. Sunday outing",
+      "items": [
+        {
+          "id": "11048:000558",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "103A": 25
+          },
+          "advance_px": [
+            470
+          ],
+          "glyphs": [
+            41
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_051524_980670_v0121_preview_appointment.png",
+      "mode": "Tent preview. Sunday appointment",
+      "items": [
+        {
+          "id": "11048:002857",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {},
+          "advance_px": [
+            458,
+            424
+          ],
+          "glyphs": [
+            47,
+            41
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_051530_803401_v0121_preview_mutual.png",
+      "mode": "Tent preview. Embrace",
+      "items": [
+        {
+          "id": "11047:005cb1",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "039A": 33,
+            "039B": 52
+          },
+          "advance_px": [
+            536
+          ],
+          "glyphs": [
+            31
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_044942_545325_v0120_preview_request.png",
+      "mode": "Tent preview. Medical supplies request",
+      "items": [
+        {
+          "id": "11037:001258",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {},
+          "advance_px": [
+            534,
+            126
+          ],
+          "glyphs": [
+            54,
+            12
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_044948_457145_v0120_preview_confession.png",
+      "mode": "Tent preview. Confession with Estelle",
+      "items": [
+        {
+          "id": "11038:001cfc",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "019B": 33
+          },
+          "advance_px": [
+            552,
+            266
+          ],
+          "glyphs": [
+            42,
+            27
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_045004_437908_v0120_preview_frown.png",
+      "mode": "Tent preview. Thinking over the confession",
+      "items": [
+        {
+          "id": "11038:0066f7",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "453A": 33
+          },
+          "advance_px": [
+            548
+          ],
+          "glyphs": [
+            41
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_045010_273164_v0120_preview_kiss.png",
+      "mode": "Tent preview. Kissing back",
+      "items": [
+        {
+          "id": "11040:0000b5",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "035A": 52,
+            "035B": 33
+          },
+          "advance_px": [
+            522
+          ],
+          "glyphs": [
+            30
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_045018_622719_v0120_preview_embrace.png",
+      "mode": "Tent preview. Mutual embrace",
+      "items": [
+        {
+          "id": "11041:000f27",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "039A": 33,
+            "039B": 52
+          },
+          "advance_px": [
+            536
+          ],
+          "glyphs": [
+            31
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_045024_546933_v0120_preview_greeting.png",
+      "mode": "Tent preview. Greeting with repeated name",
+      "items": [
+        {
+          "id": "11042:0002fc",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "057B": 33
+          },
+          "advance_px": [
+            546
+          ],
+          "glyphs": [
+            29
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_045032_548646_v0120_preview_radio.png",
+      "mode": "Tent preview. Radio waves",
+      "items": [
+        {
+          "id": "11043:0002aa",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "119A": 33
+          },
+          "advance_px": [
+            544
+          ],
+          "glyphs": [
+            41
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_045038_378920_v0120_preview_rumor.png",
+      "mode": "Tent preview. Strange rumor",
+      "items": [
+        {
+          "id": "11043:000471",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "119A": 33
+          },
+          "advance_px": [
+            550
+          ],
+          "glyphs": [
+            41
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_042023_700747_v0119_preview_crush.png",
+      "mode": "Tent preview. Crush rumor with long names",
+      "items": [
+        {
+          "id": "11031:0003e0",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "390C": 25,
+            "390A": 33,
+            "390B": 52
+          },
+          "advance_px": [
+            552
+          ],
+          "glyphs": [
+            29
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_042036_766240_v0119_preview_gift.png",
+      "mode": "Tent preview. Gift rumor with item 268",
+      "items": [
+        {
+          "id": "11032:00036a",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "391C": 25,
+            "391A": 8
+          },
+          "advance_px": [
+            552
+          ],
+          "glyphs": [
+            29
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_042057_831633_v0119_preview_pronoun.png",
+      "mode": "Tent preview. Crush with listener pronoun",
+      "items": [
+        {
+          "id": "11031:00037c",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "390A": 52
+          },
+          "advance_px": [
+            246,
+            304
+          ],
+          "glyphs": [
+            25,
+            24
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_042104_858934_v0119_preview_estelle.png",
+      "mode": "Tent preview. Estelle and item 268",
+      "items": [
+        {
+          "id": "11032:00023b",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "391A": 33
+          },
+          "advance_px": [
+            130,
+            496
+          ],
+          "glyphs": [
+            14,
+            35
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_042132_621244_v0119_preview_appeal.png",
+      "mode": "Tent preview. Animal appeal for help",
+      "items": [
+        {
+          "id": "11035:000eea",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "081B": 25,
+            "081A": 33
+          },
+          "advance_px": [
+            524
+          ],
+          "glyphs": [
+            34
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_042138_476639_v0119_preview_scipio.png",
+      "mode": "Tent preview. Scipio asking the group",
+      "items": [
+        {
+          "id": "11035:0018c3",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "081A": 33
+          },
+          "advance_px": [
+            548,
+            144
+          ],
+          "glyphs": [
+            41,
+            15
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_035206_940086_v0118_preview_reunion.png",
+      "mode": "Tent preview. Scipio wants a reunion",
+      "items": [
+        {
+          "id": "11029:00325e",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "382A": 25,
+            "382B": 33
+          },
+          "advance_px": [
+            548
+          ],
+          "glyphs": [
+            35
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_035216_372680_v0118_preview_rejection.png",
+      "mode": "Tent preview. Rejection with the longest distinct names",
+      "items": [
+        {
+          "id": "11029:00b01a",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "383B": 52,
+            "383A": 33
+          },
+          "advance_px": [
+            544
+          ],
+          "glyphs": [
+            32
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_035235_978006_v0118_preview_call.png",
+      "mode": "Tent preview. Animal thanks with two supplied long names",
+      "items": [
+        {
+          "id": "11030:00366a",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "055A": 52,
+            "055B": 33
+          },
+          "advance_px": [
+            550
+          ],
+          "glyphs": [
+            34
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_035244_728127_v0118_preview_rumor.png",
+      "mode": "Tent preview. Rumor about two characters",
+      "items": [
+        {
+          "id": "11031:00005d",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "390A": 33,
+            "390B": 52
+          },
+          "advance_px": [
+            448,
+            116
+          ],
+          "glyphs": [
+            24,
+            13
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_032948_477990_v0117_preview_apology.png",
+      "mode": "Tent preview. Scipio demands an apology",
+      "items": [
+        {
+          "id": "11022:0004f9",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "348A": 25,
+            "348B": 33
+          },
+          "advance_px": [
+            548
+          ],
+          "glyphs": [
+            37
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_032957_617400_v0117_preview_thanks.png",
+      "mode": "Tent preview. Scipio voices thanks",
+      "items": [
+        {
+          "id": "11023:001a46",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "055A": 25,
+            "055B": 33
+          },
+          "advance_px": [
+            548
+          ],
+          "glyphs": [
+            37
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_033019_636931_v0117_preview_level.png",
+      "mode": "Tent preview. Level increase with two full-width digits and an arrow",
+      "items": [
+        {
+          "id": "11018:000fa5",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {},
+          "advance_px": [
+            144
+          ],
+          "glyphs": [
+            11
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_033025_576815_v0117_preview_charm.png",
+      "mode": "Tent preview. Charm result with both names and Affection",
+      "items": [
+        {
+          "id": "11026:0000ba",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "371B": 33,
+            "371C": 52
+          },
+          "advance_px": [
+            530,
+            104
+          ],
+          "glyphs": [
+            29,
+            10
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_030644_313996_v0116_preview_meeting.png",
+      "mode": "Tent preview. Strategy meeting with wide digits and Wednesday",
+      "items": [
+        {
+          "id": "11012:00332d",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {},
+          "advance_px": [
+            426
+          ],
+          "glyphs": [
+            37
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_030652_210981_v0116_preview_outing.png",
+      "mode": "Tent preview. Invitation to the botanic gardens",
+      "items": [
+        {
+          "id": "11013:001353",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {},
+          "advance_px": [
+            466
+          ],
+          "glyphs": [
+            46
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_030707_671432_v0116_preview_ratings.png",
+      "mode": "Tent preview. Program name, two skill ratings and knowledge requirements",
+      "items": [
+        {
+          "id": "11014:0002db",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {},
+          "advance_px": [
+            260,
+            390,
+            416
+          ],
+          "glyphs": [
+            26,
+            33,
+            45
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_030713_566233_v0116_preview_study.png",
+      "mode": "Tent preview. Disappointed student with a long original name",
+      "items": [
+        {
+          "id": "11017:000179",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "325B": 33
+          },
+          "advance_px": [
+            540
+          ],
+          "glyphs": [
+            40
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_023252_424949_v0115_preview_breakup.png",
+      "mode": "Tent preview. Breakup result with the longest original name pair",
+      "items": [
+        {
+          "id": "11010:0076e3",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "105A": 52,
+            "105B": 33
+          },
+          "advance_px": [
+            518
+          ],
+          "glyphs": [
+            31
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_023300_930110_v0115_preview_avert.png",
+      "mode": "Tent preview. Averted gaze with both names reversed",
+      "items": [
+        {
+          "id": "11011:003d4f",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "037A": 33,
+            "037B": 52
+          },
+          "advance_px": [
+            552
+          ],
+          "glyphs": [
+            33
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_023325_186391_v0115_preview_seasons.png",
+      "mode": "Tent preview. Complete seasonal scent list",
+      "items": [
+        {
+          "id": "11011:00340a",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {},
+          "advance_px": [
+            448,
+            440,
+            382
+          ],
+          "glyphs": [
+            46,
+            44,
+            41
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_023331_022867_v0115_preview_appeal.png",
+      "mode": "Tent preview. Scipio appeals to the group",
+      "items": [
+        {
+          "id": "11012:0002a5",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "A": 25
+          },
+          "advance_px": [
+            54,
+            352
+          ],
+          "glyphs": [
+            5,
+            30
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_020956_983506_v0114_preview_topic.png",
+      "mode": "Tent preview. Conversation topic 13 expanded to 53 bytes",
+      "items": [
+        {
+          "id": "11010:00010a",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {},
+          "advance_px": [
+            132,
+            508
+          ],
+          "glyphs": [
+            15,
+            53
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_021005_524470_v0114_preview_missed.png",
+      "mode": "Tent preview. Missed date with longest original cast label",
+      "items": [
+        {
+          "id": "11009:00004b",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "311A": 33
+          },
+          "advance_px": [
+            382
+          ],
+          "glyphs": [
+            24
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_021031_883895_v0114_preview_order.png",
+      "mode": "Tent preview. Long restaurant order",
+      "items": [
+        {
+          "id": "11008:01c83c",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {},
+          "advance_px": [
+            426,
+            350
+          ],
+          "glyphs": [
+            41,
+            36
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_021037_721299_v0114_preview_farewell.png",
+      "mode": "Tent preview. Final date response",
+      "items": [
+        {
+          "id": "11008:028891",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {},
+          "advance_px": [
+            328,
+            324,
+            136
+          ],
+          "glyphs": [
+            34,
+            35,
+            18
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_014451_064338_v0113_preview_venue.png",
+      "mode": "Tent preview. Widest date invitation and destination",
+      "items": [
+        {
+          "id": "11008:0018f1",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {},
+          "advance_px": [
+            508
+          ],
+          "glyphs": [
+            50
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_014501_032991_v0113_preview_wind.png",
+      "mode": "Tent preview. Longest original name in a three-line page",
+      "items": [
+        {
+          "id": "11007:00094b",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "042B": 33
+          },
+          "advance_px": [
+            546,
+            110,
+            82
+          ],
+          "glyphs": [
+            41,
+            11,
+            9
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_014516_944021_v0113_preview_mutual.png",
+      "mode": "Tent preview. Two distinct original names",
+      "items": [
+        {
+          "id": "11007:0035db",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "043A": 33,
+            "043B": 52
+          },
+          "advance_px": [
+            434,
+            224
+          ],
+          "glyphs": [
+            22,
+            23
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_014526_211846_v0113_preview_painting.png",
+      "mode": "Tent preview. Longest original name in the portrait response",
+      "items": [
+        {
+          "id": "11008:0100b8",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "310C": 33
+          },
+          "advance_px": [
+            378,
+            498
+          ],
+          "glyphs": [
+            40,
+            37
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_011653_634354_v0112_preview_gaze.png",
+      "mode": "Tent preview. Longest pair of distinct original names",
+      "items": [
+        {
+          "id": "11004:0016e1",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "037A": 33,
+            "037B": 52
+          },
+          "advance_px": [
+            552
+          ],
+          "glyphs": [
+            33
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_011704_747587_v0112_preview_change.png",
+      "mode": "Tent preview. Longest original name with topic change 13",
+      "items": [
+        {
+          "id": "11003:0031a6",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "009B": 33
+          },
+          "advance_px": [
+            550
+          ],
+          "glyphs": [
+            40
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_011744_956979_v0112_preview_chat.png",
+      "mode": "Tent preview. Longest original name with conversation topic 13",
+      "items": [
+        {
+          "id": "11003:0000b3",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "908B": 33
+          },
+          "advance_px": [
+            536
+          ],
+          "glyphs": [
+            38
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_011802_300694_v0112_preview_annoyed.png",
+      "mode": "Tent preview. Cat and longest original target name",
+      "items": [
+        {
+          "id": "11004:00043a",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "430B": 25,
+            "430A": 33
+          },
+          "advance_px": [
+            534
+          ],
+          "glyphs": [
+            33
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_004849_062279_v0111_preview_meal.png",
+      "mode": "Tent preview. Widest English restaurant order",
+      "items": [
+        {
+          "id": "10997:0002db",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {},
+          "advance_px": [
+            396
+          ],
+          "glyphs": [
+            39
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_004858_336931_v0111_preview_lunch.png",
+      "mode": "Tent preview. One companion and widest English lunch location",
+      "items": [
+        {
+          "id": "11000:002942",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "032B": 27
+          },
+          "advance_px": [
+            202,
+            394
+          ],
+          "glyphs": [
+            18,
+            39
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_004919_030704_v0111_preview_topic.png",
+      "mode": "Tent preview. Longest original name, topic 13",
+      "items": [
+        {
+          "id": "11001:001068",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "903B": 33
+          },
+          "advance_px": [
+            542,
+            428
+          ],
+          "glyphs": [
+            39,
+            42
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_004928_503056_v0111_preview_glare.png",
+      "mode": "Tent preview. Original first name and English second name",
+      "items": [
+        {
+          "id": "11001:00113a",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "071A": 33,
+            "071B": 27
+          },
+          "advance_px": [
+            548
+          ],
+          "glyphs": [
+            40
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_002256_896832_v0110_preview_location.png",
+      "mode": "Tent preview. Widest English meeting place",
+      "items": [
+        {
+          "id": "10991:002d15",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {},
+          "advance_px": [
+            436
+          ],
+          "glyphs": [
+            45
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_002306_484084_v0110_preview_classes.png",
+      "mode": "Tent preview. Widest English morning timetable",
+      "items": [
+        {
+          "id": "10996:0009fa",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {},
+          "advance_px": [
+            408
+          ],
+          "glyphs": [
+            40
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_002340_465379_v0110_preview_group.png",
+      "mode": "Tent preview. Three participants, topic 13",
+      "items": [
+        {
+          "id": "10993:0019c9",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {},
+          "advance_px": [
+            474
+          ],
+          "glyphs": [
+            47
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_002349_985087_v0110_preview_rumor.png",
+      "mode": "Tent preview. Original longest cast name",
+      "items": [
+        {
+          "id": "10992:00006c",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "160A": 33
+          },
+          "advance_px": [
+            550
+          ],
+          "glyphs": [
+            41
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261216_002208_391214_v0110_live_gen.png",
+      "mode": "Live cast selection, packed menu names",
+      "items": [
+        {
+          "id": "cast:role",
+          "box": [
+            69,
+            84,
+            80,
+            39
+          ],
+          "language": "ja"
+        },
+        {
+          "id": "cast:name",
+          "box": [
+            181,
+            90,
+            242,
+            28
+          ],
+          "label": "Kenji Gen",
+          "cast_id": 22
+        },
+        {
+          "id": "cast:profile",
+          "box": [
+            48,
+            333,
+            552,
+            84
+          ],
+          "lines": 3,
+          "line_step": 28
+        },
+        {
+          "id": "cast:controls",
+          "box": [
+            117,
+            432,
+            376,
+            35
+          ],
+          "language": "ja"
+        }
+      ]
+    },
+    {
+      "file": "20261216_002214_450958_v0110_live_kinjo.png",
+      "mode": "Live cast selection, packed menu names",
+      "items": [
+        {
+          "id": "cast:role",
+          "box": [
+            69,
+            84,
+            80,
+            39
+          ],
+          "language": "ja"
+        },
+        {
+          "id": "cast:name",
+          "box": [
+            181,
+            90,
+            242,
+            28
+          ],
+          "label": "Miki Kinjo",
+          "cast_id": 23
+        },
+        {
+          "id": "cast:profile",
+          "box": [
+            48,
+            333,
+            552,
+            84
+          ],
+          "lines": 3,
+          "line_step": 28
+        },
+        {
+          "id": "cast:controls",
+          "box": [
+            117,
+            432,
+            376,
+            35
+          ],
+          "language": "ja"
+        }
+      ]
+    },
+    {
+      "file": "20261215_235528_477385_v019_live_gen.png",
+      "mode": "Live cast selection from fresh debug boot",
+      "items": [
+        {
+          "id": "cast:role",
+          "box": [
+            69,
+            84,
+            80,
+            39
+          ],
+          "language": "ja"
+        },
+        {
+          "id": "cast:name",
+          "box": [
+            181,
+            90,
+            242,
+            28
+          ],
+          "label": "Kenji Gen",
+          "cast_id": 22
+        },
+        {
+          "id": "cast:profile",
+          "box": [
+            48,
+            333,
+            552,
+            84
+          ],
+          "lines": 3,
+          "line_step": 28
+        },
+        {
+          "id": "cast:controls",
+          "box": [
+            117,
+            432,
+            376,
+            35
+          ],
+          "language": "ja"
+        }
+      ]
+    },
+    {
+      "file": "20261215_235534_539275_v019_live_kinjo.png",
+      "mode": "Live cast selection from fresh debug boot",
+      "items": [
+        {
+          "id": "cast:role",
+          "box": [
+            69,
+            84,
+            80,
+            39
+          ],
+          "language": "ja"
+        },
+        {
+          "id": "cast:name",
+          "box": [
+            181,
+            90,
+            242,
+            28
+          ],
+          "label": "Miki Kinjo",
+          "cast_id": 23
+        },
+        {
+          "id": "cast:profile",
+          "box": [
+            48,
+            333,
+            552,
+            84
+          ],
+          "lines": 3,
+          "line_step": 28
+        },
+        {
+          "id": "cast:controls",
+          "box": [
+            117,
+            432,
+            376,
+            35
+          ],
+          "language": "ja"
+        }
+      ]
+    },
+    {
+      "file": "20261215_235558_961497_v019_live_long.png",
+      "mode": "Live cast selection from fresh debug boot",
+      "items": [
+        {
+          "id": "cast:role",
+          "box": [
+            69,
+            84,
+            80,
+            39
+          ],
+          "language": "ja"
+        },
+        {
+          "id": "cast:name",
+          "box": [
+            181,
+            90,
+            242,
+            28
+          ],
+          "label": "Huang Estelle Vara",
+          "cast_id": 33
+        },
+        {
+          "id": "cast:profile",
+          "box": [
+            48,
+            333,
+            552,
+            84
+          ],
+          "lines": 3,
+          "line_step": 28
+        },
+        {
+          "id": "cast:controls",
+          "box": [
+            117,
+            432,
+            376,
+            35
+          ],
+          "language": "ja"
+        }
+      ]
+    },
+    {
+      "file": "20261215_234634_493380_v019_preview_training.png",
+      "mode": "Tent preview with Willpower as the training stat",
+      "items": [
+        {
+          "id": "10989:000203",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {},
+          "advance_px": [
+            328
+          ],
+          "glyphs": [
+            36
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261215_234651_901769_v019_preview_shoulders.png",
+      "mode": "Tent preview with original names",
+      "items": [
+        {
+          "id": "10989:000297",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "157B": 33
+          },
+          "advance_px": [
+            544
+          ],
+          "glyphs": [
+            41
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261215_234722_638630_v019_preview_posts.png",
+      "mode": "Tent preview with original names",
+      "items": [
+        {
+          "id": "10988:0240ca",
+          "end": "10988:0240dd",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "152A": 33,
+            "152B": 52
+          },
+          "advance_px": [
+            450,
+            204
+          ],
+          "glyphs": [
+            24,
+            20
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261215_234739_817716_v019_preview_promotion.png",
+      "mode": "Tent preview with original names",
+      "items": [
+        {
+          "id": "10986:000427",
+          "end": "10986:000439",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "136A": 33
+          },
+          "advance_px": [
+            546,
+            82
+          ],
+          "glyphs": [
+            40,
+            9
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261215_232445_107967_v018_preview_gaze.png",
+      "mode": "Tent preview with original names",
+      "items": [
+        {
+          "id": "10984:0015bf",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "037A": 33,
+            "037B": 52
+          },
+          "advance_px": [
+            552
+          ],
+          "glyphs": [
+            33
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261215_232505_212906_v018_preview_bow.png",
+      "mode": "Tent preview with original names",
+      "items": [
+        {
+          "id": "10980:000458",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "066A": 17,
+            "066B": 33
+          },
+          "advance_px": [
+            550
+          ],
+          "glyphs": [
+            36
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261215_232529_744724_v018_preview_gripe.png",
+      "mode": "Tent preview with original names",
+      "items": [
+        {
+          "id": "10975:00117c",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "044A": 33,
+            "044B": 52
+          },
+          "advance_px": [
+            528
+          ],
+          "glyphs": [
+            31
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261215_232542_385872_v018_preview_startle.png",
+      "mode": "Tent preview with original names, first line of two",
+      "items": [
+        {
+          "id": "10977:000869",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "048A": 33,
+            "048B": 52
+          },
+          "advance_px": [
+            476
+          ],
+          "glyphs": [
+            26
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261215_224832_732828_v017_preview_estelle.png",
+      "mode": "Tent preview with original name and English topic 13",
+      "items": [
+        {
+          "id": "10969:0011e6",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "008C": 33
+          },
+          "advance_px": [
+            536
+          ],
+          "glyphs": [
+            38
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261215_224840_415603_v017_preview_switch.png",
+      "mode": "Tent preview with original name and English topic 13 after a subject change",
+      "items": [
+        {
+          "id": "10969:004005",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "009B": 33
+          },
+          "advance_px": [
+            550
+          ],
+          "glyphs": [
+            40
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261215_221917_796491_v016_preview_silence_end.png",
+      "mode": "Tent preview after all three lines finished drawing",
+      "items": [
+        {
+          "id": "10813:000a0b",
+          "end": "10813:000a55",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "advance_px": [
+            270,
+            270,
+            270
+          ],
+          "glyphs": [
+            45,
+            45,
+            45
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261215_221928_264995_v016_preview_penguin.png",
+      "mode": "Tent preview with original penguin name",
+      "items": [
+        {
+          "id": "10888:000521",
+          "end": "10888:00052c",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "001B": 17
+          },
+          "advance_px": [
+            78,
+            368
+          ],
+          "glyphs": [
+            7,
+            32
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261215_221936_942161_v016_preview_helper.png",
+      "mode": "Tent preview with original name and 49-byte first row",
+      "items": [
+        {
+          "id": "10915:0001f3",
+          "end": "10915:000213",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "001A": 33
+          },
+          "advance_px": [
+            530,
+            376
+          ],
+          "glyphs": [
+            39,
+            36
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261215_214536_529583_v015_preview_three.png",
+      "mode": "Tent preview with original names for three distinct actors",
+      "items": [
+        {
+          "id": "10673:000823",
+          "end": "10673:00083d",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "001D": 33,
+            "001E": 52,
+            "001F": 60
+          },
+          "advance_px": [
+            528,
+            134
+          ],
+          "glyphs": [
+            25,
+            14
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261215_214545_151396_v015_preview_rumor.png",
+      "mode": "Tent preview with original names",
+      "items": [
+        {
+          "id": "10696:001116",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "001B": 33,
+            "001A": 52
+          },
+          "advance_px": [
+            482
+          ],
+          "glyphs": [
+            26
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261215_214632_493966_v015_preview_gossip.png",
+      "mode": "Tent preview with original name and 51-byte first row",
+      "items": [
+        {
+          "id": "10696:000556",
+          "end": "10696:00058f",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "001A": 33
+          },
+          "advance_px": [
+            550,
+            176,
+            172
+          ],
+          "glyphs": [
+            41,
+            20,
+            18
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261215_214640_760667_v015_preview_result.png",
+      "mode": "Tent preview with original names",
+      "items": [
+        {
+          "id": "10685:000291",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "001A": 33,
+            "001B": 52
+          },
+          "advance_px": [
+            448
+          ],
+          "glyphs": [
+            23
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261215_212146_965081_v014_preview_mixed1.png",
+      "mode": "Tent preview with original name expansion",
+      "items": [
+        {
+          "id": "10544:0002ed",
+          "end": "10544:000313",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "001A": 33
+          },
+          "advance_px": [
+            552,
+            336
+          ],
+          "glyphs": [
+            42,
+            34
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261215_212152_041051_v014_preview_mixed2.png",
+      "mode": "Tent preview with original name expansion",
+      "items": [
+        {
+          "id": "10591:001b16",
+          "end": "10591:001b36",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "001A": 33,
+            "001B": 27
+          },
+          "advance_px": [
+            548,
+            322
+          ],
+          "glyphs": [
+            40,
+            27
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261215_212216_943232_v014_preview_confession.png",
+      "mode": "Tent preview with English name expansion",
+      "items": [
+        {
+          "id": "10544:0002ed",
+          "end": "10544:000313",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "001A": 33
+          },
+          "advance_px": [
+            494,
+            336
+          ],
+          "glyphs": [
+            50,
+            34
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261215_212221_949496_v014_preview_jealous.png",
+      "mode": "Tent preview with English name expansion",
+      "items": [
+        {
+          "id": "10591:001b16",
+          "end": "10591:001b36",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "001A": 33,
+            "001B": 27
+          },
+          "advance_px": [
+            490,
+            428
+          ],
+          "glyphs": [
+            48,
+            41
+          ],
+          "overlaps": 0,
+          "gap_sum": 0
+        }
+      ]
+    },
+    {
+      "file": "20261215_211844_783323_v013_preview_mixed2.png",
+      "mode": "0.1.3 regression sample with original names, clipped at right",
+      "items": [
+        {
+          "id": "10591:001b16",
+          "end": "10591:001b36",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "test_cast": {
+            "001A": 33,
+            "001B": 27
+          },
+          "advance_px": [
+            594,
+            342
+          ],
+          "glyphs": [
+            40,
+            27
+          ],
+          "overlaps": 0,
+          "gap_sum_px": [
+            46,
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "file": "20261215_204722_807064_v012_preview_rescue.png",
+      "mode": "Tent renderer preview with names assigned for the fit test",
+      "items": [
+        {
+          "id": "10394:00096c",
+          "end": "10394:000989",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "lines": 2,
+          "test_cast": {
+            "001A": 27,
+            "001B": 33
+          }
+        }
+      ]
+    },
+    {
+      "file": "20261215_204728_051939_v012_preview_class.png",
+      "mode": "Tent renderer preview with names assigned for the fit test",
+      "items": [
+        {
+          "id": "10436:000781",
+          "end": "10436:000794",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "lines": 2,
+          "test_cast": {
+            "001C": 27,
+            "001B": 33
+          }
+        }
+      ]
+    },
+    {
+      "file": "20261215_201816_885430_v011_preview_miki.png",
+      "mode": "Tent renderer preview, not the story location",
+      "items": [
+        {
+          "id": "10295:000a13",
+          "end": "10295:000a43",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "file": "20261215_201829_156851_v011_preview_name.png",
+      "mode": "Tent renderer preview with a test cast expansion",
+      "items": [
+        {
+          "id": "10300:0019e2",
+          "end": "10300:0019f5",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "lines": 2,
+          "test_cast": {
+            "001C": 27
+          }
+        }
+      ]
+    },
+    {
+      "file": "20261215_201908_535656_v011_preview_limit.png",
+      "mode": "Tent renderer preview at the working column limit",
+      "items": [
+        {
+          "id": "10302:0000c1",
+          "end": "10302:0000e0",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "lines": 2,
+          "max_columns": 46
+        }
+      ]
+    },
+    {
+      "file": "20261215_201916_473084_v011_preview_music.png",
+      "mode": "Tent renderer preview with a full-width music glyph",
+      "items": [
+        {
+          "id": "10295:00167a",
+          "end": "10295:0016b4",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "lines": 3
+        }
+      ]
+    },
+    {
+      "file": "20261215_193033_258174_v010_normal_terminal2.png",
+      "items": [
+        {
+          "id": "12000:000092",
+          "label": "Boot banner",
+          "box": [
+            32,
+            134,
+            342,
+            85
+          ]
+        },
+        {
+          "id": "12000:00010c",
+          "label": "Boot narration",
+          "box": [
+            32,
+            240,
+            576,
+            215
+          ],
+          "font_px": 18
+        }
+      ]
+    },
+    {
+      "file": "20261215_193246_798588_v010_untouched_pad.png",
+      "items": [
+        {
+          "id": "elf:3a2908",
+          "label": "New Game",
+          "box": [
+            48,
+            68,
+            192,
+            35
+          ],
+          "advance_px": 90
+        },
+        {
+          "id": "elf:3a2918",
+          "label": "Continue",
+          "box": [
+            48,
+            111,
+            192,
+            35
+          ],
+          "advance_px": 88
+        },
+        {
+          "id": "legend",
+          "language": "ja",
+          "box": [
+            226,
+            431,
+            187,
+            38
+          ]
+        }
+      ]
+    },
+    {
+      "file": "20261215_192102_891110_v010_final_story.png",
+      "items": [
+        {
+          "id": "12275:Hero",
+          "box": [
+            48,
+            68,
+            356,
+            35
+          ]
+        },
+        {
+          "id": "12275:Hero.body",
+          "box": [
+            48,
+            362,
+            552,
+            57
+          ],
+          "line_step": 28
+        }
+      ]
+    },
+    {
+      "file": "20261215_192802_655437_v010_checked_cast.png",
+      "items": [
+        {
+          "id": "cast:role",
+          "box": [
+            69,
+            84,
+            80,
+            39
+          ],
+          "language": "ja"
+        },
+        {
+          "id": "cast:name",
+          "box": [
+            181,
+            90,
+            242,
+            28
+          ],
+          "label": "Miki Kinjo"
+        },
+        {
+          "id": "cast:profile",
+          "box": [
+            48,
+            333,
+            552,
+            84
+          ],
+          "lines": 3,
+          "line_step": 28
+        }
+      ]
+    },
+    {
+      "file": "20261215_192824_875616_v010_checked_date.png",
+      "items": [
+        {
+          "id": "calendar:day",
+          "box": [
+            99,
+            224,
+            396,
+            33
+          ],
+          "language": "ja"
+        }
+      ]
+    },
+    {
+      "file": "20261215_192222_630784_v010_final_caption2.png",
+      "items": [
+        {
+          "id": "12112:caption2",
+          "box": [
+            43,
+            215,
+            552,
+            56
+          ],
+          "line_step": 28,
+          "control": "/n"
+        }
+      ]
+    },
+    {
+      "file": "20261215_192909_562780_v010_checked_tent.png",
+      "items": [
+        {
+          "id": "10288:tent",
+          "box": [
+            47,
+            327,
+            554,
+            98
+          ],
+          "line_step_ee": 26,
+          "advance_px": [
+            394,
+            274
+          ],
+          "glyphs": [
+            41,
+            28
+          ],
+          "overlaps": 0,
+          "observed_ee_object": "0x18f8fa0"
+        }
+      ]
+    },
+    {
+      "file": "20261220_trial_battle_window_sheet.png",
+      "note": "Contact sheet of 640x480 frames",
+      "items": [
+        {
+          "id": "battle:message",
+          "box": [
+            206,
+            287,
+            342,
+            40
+          ],
+          "lines": 2,
+          "line_step": 21,
+          "safe_width": 300
+        },
+        {
+          "id": "battle:portrait",
+          "box": [
+            506,
+            223,
+            126,
+            116
+          ]
+        },
+        {
+          "id": "battle:banner",
+          "box": [
+            0,
+            147,
+            640,
+            51
+          ],
+          "language": "ja"
+        }
+      ]
+    },
+    {
+      "file": "20261220_150943_859071_trial_briefing.png",
+      "items": [
+        {
+          "id": "briefing:title",
+          "box": [
+            31,
+            22,
+            97,
+            26
+          ],
+          "language": "ja"
+        },
+        {
+          "id": "briefing:message",
+          "box": [
+            88,
+            362,
+            552,
+            56
+          ],
+          "line_step": 28,
+          "language": "ja"
+        }
+      ]
+    },
+    {
+      "file": "20261220_153648_201260_trial_battle3.png",
+      "items": [
+        {
+          "id": "battle:objective",
+          "box": [
+            8,
+            258,
+            146,
+            28
+          ],
+          "language": "ja"
+        },
+        {
+          "id": "battle:map",
+          "box": [
+            12,
+            308,
+            136,
+            146
+          ]
+        },
+        {
+          "id": "battle:player",
+          "box": [
+            155,
+            340,
+            116,
+            126
+          ]
+        },
+        {
+          "id": "battle:squad",
+          "box": [
+            275,
+            348,
+            356,
+            118
+          ],
+          "language": "ja"
+        }
+      ]
+    }
+  ]
+}

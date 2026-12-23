@@ -1,0 +1,229 @@
+{
+  "build": "0.1.45",
+  "resolution": [
+    640,
+    480
+  ],
+  "coordinates": "x, y, width, height",
+  "issues": [
+    {
+      "id": "QA1",
+      "source": "new game",
+      "description": "Will. leaves clear space before 120/120.",
+      "box": [
+        374,
+        157,
+        208,
+        27
+      ],
+      "file": "20261223_183021_649959_qa45_stats.png"
+    },
+    {
+      "id": "QA2",
+      "source": "new game",
+      "description": "The English title strip covers the kana and their outlines.",
+      "box": [
+        162,
+        279,
+        243,
+        31
+      ],
+      "file": "20261223_185629_548148_qa45_titleverified.png"
+    },
+    {
+      "id": "QA3",
+      "source": "new game",
+      "description": "Bond appears once above the live rating.",
+      "box": [
+        234,
+        337,
+        180,
+        83
+      ],
+      "file": "20261223_190811_569673_qa45_aftermeal2.png"
+    },
+    {
+      "id": "QA4",
+      "source": "new game",
+      "description": "The Medals badge has padding on both sides.",
+      "box": [
+        16,
+        105,
+        50,
+        24
+      ],
+      "file": "20261223_190844_023485_qa45_badge.png"
+    },
+    {
+      "id": "QA5",
+      "source": "alert",
+      "description": "Kanata S shows Type 97 Rifle.",
+      "box": [
+        351,
+        98,
+        185,
+        24
+      ],
+      "file": "20261223_183109_057312_qa45_gear.png"
+    },
+    {
+      "id": "QA6",
+      "source": "alert",
+      "description": "The roster shows Green Gum, Queen of Hearts, Balt, Black and Kenji.",
+      "box": [
+        43,
+        120,
+        185,
+        148
+      ],
+      "file": "20261223_183111_988549_qa45_vehicle.png"
+    },
+    {
+      "id": "QA7",
+      "source": "alert",
+      "description": "T95 AA Vehicle shows 20mm Gatling.",
+      "box": [
+        350,
+        98,
+        202,
+        25
+      ],
+      "file": "20261223_183113_192409_qa45_aa.png"
+    },
+    {
+      "id": "QA8",
+      "source": "alert",
+      "description": "Green Gum, Raiden, Nue Strike and Nue Slash appear in English.",
+      "box": [
+        14,
+        14,
+        306,
+        197
+      ],
+      "file": "20261223_183122_154134_qa45_mount.png"
+    },
+    {
+      "id": "QA9",
+      "source": "alert",
+      "description": "The T92 lists 25mm Cannon and AA Missiles (6).",
+      "box": [
+        125,
+        154,
+        183,
+        60
+      ],
+      "file": "20261223_183131_815828_qa45_tank.png"
+    },
+    {
+      "id": "QA10",
+      "source": "alert",
+      "description": "Side, Depth, Type, Shape and Sloped are visible.",
+      "box": [
+        330,
+        153,
+        310,
+        59
+      ],
+      "file": "20261223_183133_158556_qa45_sub.png"
+    },
+    {
+      "id": "QA11",
+      "source": "alert",
+      "description": "Ground, Normal and the speed units have separate space.",
+      "box": [
+        37,
+        156,
+        282,
+        226
+      ],
+      "file": "20261223_183133_158556_qa45_sub.png"
+    },
+    {
+      "id": "QA12",
+      "source": "alert",
+      "description": "Direct and the range number and unit fit.",
+      "box": [
+        25,
+        262,
+        292,
+        79
+      ],
+      "file": "20261223_183134_385851_qa45_arms.png"
+    },
+    {
+      "id": "QA13",
+      "source": "alert",
+      "description": "Missile and Arcing fit above the damage line.",
+      "box": [
+        199,
+        133,
+        120,
+        207
+      ],
+      "file": "20261223_183135_489382_qa45_missile.png"
+    },
+    {
+      "id": "QA14",
+      "source": "alert",
+      "description": "The cost reads Pay Influence. Class tags use Aslt.",
+      "box": [
+        395,
+        348,
+        230,
+        42
+      ],
+      "file": "20261223_183106_274915_qa45_class.png"
+    },
+    {
+      "id": "QA15",
+      "source": "alert",
+      "description": "All four squad cards use English short names.",
+      "box": [
+        273,
+        346,
+        311,
+        38
+      ],
+      "file": "20261223_184137_369635_qa45_finalhud.png"
+    },
+    {
+      "id": "QA16",
+      "source": "alert",
+      "description": "The map uses English short names and a shorter Enemy label.",
+      "box": [
+        398,
+        94,
+        99,
+        255
+      ],
+      "file": "20261223_184136_209983_qa45_finalmap.png"
+    },
+    {
+      "id": "QA17",
+      "source": "alert",
+      "description": "The extra mark above Start is gone.",
+      "box": [
+        238,
+        314,
+        60,
+        22
+      ],
+      "file": "20261223_183229_511681_qa45_opts.png"
+    }
+  ],
+  "battle": {
+    "target4": "20261223_184657_719292_qa45_target4.png",
+    "totals": "20261223_185222_770826_qa45_totals.png",
+    "finalscore": "20261223_185258_947118_qa45_finalscore.png",
+    "vstats": "20261223_191057_950237_qa45_vstats.png",
+    "vwar": "20261223_191108_294103_qa45_vwar.png",
+    "warfinal": "20261223_191129_162486_qa45_warfinal.png",
+    "returnhome": "20261223_184902_657864_qa45_returnhome.png",
+    "end_of_day": "20261223_191200_873764_qa45_dayfinal.png"
+  },
+  "clean": [
+    "20261223_190909_432573_qa45_itemsfinal.png",
+    "20261223_190858_489989_qa45_traitfinal.png",
+    "20261223_190622_937864_qa45_eri4.png"
+  ]
+}

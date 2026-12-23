@@ -1,0 +1,6 @@
+{
+ "note": "Words the status screen draws from Japanese lookup keys. Swapped only when drawn (tools/name_display.py). Room names come from map_signs.json.",
+ "sex": {"男": "M", "女": "F"},
+ "class": {"戦車兵": "Tanker", "航空兵": "Pilot", "突撃兵": "Assault", "偵察兵": "Scout", "狙撃兵": "Sniper", "砲撃兵": "Arty.", "衛生兵": "Medic", "整備兵": "Mech.", "輜重兵": "Supply", "なし": "None"},
+ "grade": {"戦士": "Sergeant", "十翼長": "Warrant", "百翼長": "2nd Lt.", "千翼長": "1st Lt.", "万翼長": "Captain", "上級万翼長": "Major", "準竜師": "Lt. Col."}
+}
