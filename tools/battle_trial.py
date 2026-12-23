@@ -110,7 +110,7 @@ def translated(source, rows, widths, member=None):
 
 def ready():
     """Archive members that have a translated battle file."""
-    return sorted(int(p.name[7:-8]) for p in EN.glob("battle_*.en.json"))
+    return sorted(int(p.name[7:-8]) for p in EN.glob("battle_[0-9]*.en.json"))
 
 
 def compile_assets(d, program, widths):

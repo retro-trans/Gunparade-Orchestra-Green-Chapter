@@ -1,5 +1,9 @@
 # Changelog
 
+## Build tools after v0.8.0
+
+The battle script loader now selects only numbered files. This keeps the battle class name table out of the script list when rebuilding from a fresh checkout. Use the main branch for source builds. The downloadable patch is unchanged.
+
 ## 0.8.0 · First public English patch
 
 - Includes the scenario, item, menu, graphics, help and variable-width font work through 0.1.45 and the fixes for 17 opening and battle interface findings.
