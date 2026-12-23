@@ -4,6 +4,8 @@
 
 The battle script loader now selects only numbered files. This keeps the battle class name table out of the script list when rebuilding from a fresh checkout. Use the main branch for source builds. The downloadable patch is unchanged.
 
+Repeated data now compresses faster during source builds. Cutscene tests check all 19 English exports and compare local draft files when available. The layout test now accounts for the five intentional battle field moves.
+
 ## 0.8.0 · First public English patch
 
 - Includes the scenario, item, menu, graphics, help and variable-width font work through 0.1.45 and the fixes for 17 opening and battle interface findings.

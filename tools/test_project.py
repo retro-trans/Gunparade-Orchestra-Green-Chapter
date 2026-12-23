@@ -41,6 +41,7 @@ class ProjectTests(unittest.TestCase):
     def test_compact(self):
         rng = random.Random(29)
         for b in [b"", b"A", b"ABCDABCD", b"A"*520, bytes(range(256))*4,
+                  b"ABCDwide"+b"ABCDnarrow"*20+b"ABCDwide",
                   bytes(rng.randrange(4) for _ in range(4096)), self.assets[10298]]:
             encoded = compact(b)
             self.assertEqual(decompress(encoded),b)
@@ -332,7 +333,12 @@ class ProjectTests(unittest.TestCase):
         import cutscenes as c
         widths = atlas(self.disc.asset(self.disc.entries[10115]))[1]
         self.assertEqual(len(c.ready()),19)
-        self.assertEqual({m:json.loads(c.path(m).read_bytes()) for m in c.ready()},c.sources())
+        exports = {m:json.loads(c.path(m).read_bytes()) for m in c.ready()}
+        for member, lines in exports.items():
+            self.assertTrue(lines, member)
+            c.check(member, lines, widths)
+        if any(c.SOURCES.glob("*.txt")):
+            self.assertEqual(exports, c.sources())
         for member in c.ready():
             with self.subTest(member=member):
                 entry = self.disc.entries[member]
@@ -1285,7 +1291,12 @@ class ProjectTests(unittest.TestCase):
                 self.assertLessEqual(len(body.split(r"\n")),9)
         for e in catalog:
             if e.id in inv.MENU or e.name.endswith("_SIGN.DBX"):
-                before = self.disc.asset(e).decode("cp932")
+                original = self.disc.asset(e)
+                if e.id == 10174:
+                    # The battle interface also shifts five fields to fit English.
+                    from stage_ui import layout
+                    original = layout(original)
+                before = original.decode("cp932")
                 after = self.assets[e.id].decode("cp932")
                 self.assertEqual(inv.TEXT.sub("",before),inv.TEXT.sub("",after))
                 self.assertFalse(any(inv.JAPANESE.search(s) for _,s in inv.TEXT.findall(after)))

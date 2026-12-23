@@ -58,6 +58,7 @@ def compact(raw):
         maximum = min(259,len(raw)-i)
         longest = 3
         ref = None
+        probes = 0
         while pos>=0:
             if raw[pos+longest]==raw[i+longest] and raw[pos:pos+longest]==raw[i:i+longest]:
                 longest += 1
@@ -66,7 +67,13 @@ def compact(raw):
                     longest += 1
                 if longest==maximum:
                     break
-            pos = prev[pos]
+            probes += 1
+            if probes >= 16:
+                # Skip older matches that cannot beat the best length.
+                # The end bound allows copies overlapping the current token.
+                pos = raw.rfind(raw[i:i+longest+1], 0, pos+longest)
+            else:
+                pos = prev[pos]
         cost[i] = 9+cost[i+1]
         if ref is not None:
             end = min(range(i+4,i+longest+1),key=cost.__getitem__)
